@@ -733,8 +733,8 @@ footer { background:var(--N); padding-bottom:80px; }
 <section class="hero">
   <div class="hero-video">
     <div class="hero-video-fallback"></div>
-    <video autoplay muted loop playsinline>
-      <source src="videos/hero-main.mp4" type="video/mp4">
+    <video autoplay muted loop playsinline preload="none" poster="images/poster-hero.webp" data-lazy-video data-eager>
+      <source data-src="videos/hero-main.mp4" data-src-mobile="videos/hero-main-mobile.mp4" type="video/mp4">
     </video>
   </div>
   <div class="hero-overlay"></div>
@@ -887,8 +887,8 @@ footer { background:var(--N); padding-bottom:80px; }
 
 <!-- VIDEO MID -->
 <div class="video-sec">
-  <video autoplay muted loop playsinline>
-    <source src="videos/video-mid.mp4" type="video/mp4">
+  <video autoplay muted loop playsinline preload="none" poster="images/poster-mid.webp" data-lazy-video>
+    <source data-src="videos/video-mid.mp4" data-src-mobile="videos/video-mid-mobile.mp4" type="video/mp4">
   </video>
   <div class="video-sec-overlay">
     <div class="video-label">
@@ -945,8 +945,8 @@ footer { background:var(--N); padding-bottom:80px; }
 
 <!-- CTA PHOTO -->
 <div class="partners-vid">
-  <video autoplay muted loop playsinline>
-    <source src="videos/partners.mp4" type="video/mp4">
+  <video autoplay muted loop playsinline preload="none" poster="images/poster-partners.webp" data-lazy-video>
+    <source data-src="videos/partners.mp4" data-src-mobile="videos/partners-mobile.mp4" type="video/mp4">
   </video>
   <div class="partners-ov"></div>
   <div class="partners-inner">
@@ -1323,5 +1323,6 @@ footer { background:var(--N); padding-bottom:80px; }
 }
 </script>
 <script src="mobile-nav.js"></script>
+<script src="video-loader.js" defer></script>
 </body>
 </html>
