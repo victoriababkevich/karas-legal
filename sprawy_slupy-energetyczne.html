@@ -129,18 +129,6 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 }
 
 /* Hamburger – mobile */
-.hamburger {
-  display:none; flex-direction:column; gap:5px; cursor:pointer;
-  padding:8px; border-radius:8px; transition:background .2s;
-}
-.hamburger:hover { background:var(--Tl); }
-.hamburger span {
-  display:block; width:22px; height:2px;
-  background:var(--N); border-radius:2px; transition:all .25s;
-}
-.hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
-.hamburger.open span:nth-child(2) { opacity:0; }
-.hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
 
 /* Mobile menu */
 .mobile-nav {
@@ -734,9 +722,7 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
       <a href="kontakt.html" class="nav-btn">Kontakt</a>
       <a href="https://karas-legal.amberlo.io/login/?lang=pl" class="nav-panel" target="_blank" rel="noopener">Panel Klienta</a>
     </nav>
-    <button class="hamburger" id="hamburger" aria-label="Menu" type="button">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="mobileNav" aria-expanded="false" type="button"><span></span><span></span><span></span></button>
   </div>
 </header>
 <div class="mobile-nav" id="mobileNav">

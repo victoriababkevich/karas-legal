@@ -17,5 +17,10 @@
       var g=a.closest('.mn-group'); if(g && !nav.querySelector('.mn-group.open')){g.classList.add('open');g.querySelector('.mn-toggle').setAttribute('aria-expanded','true');}
     }
   });
-  new MutationObserver(function(){document.body.classList.toggle('mn-open',nav.classList.contains('open'));}).observe(nav,{attributes:true,attributeFilter:['class']});
+  var burger=document.getElementById('hamburger');
+  new MutationObserver(function(){
+    var isOpen=nav.classList.contains('open');
+    document.body.classList.toggle('mn-open',isOpen);
+    if(burger) burger.setAttribute('aria-expanded',isOpen?'true':'false');
+  }).observe(nav,{attributes:true,attributeFilter:['class']});
 })();

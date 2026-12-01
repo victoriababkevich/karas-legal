@@ -42,12 +42,6 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 .dropdown-menu .dm-sep { height:1px; background:var(--bdr); margin:6px 0; }
 .dropdown-menu .dm-label { font-size:10.5px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--mut); padding:6px 14px 2px; }
 .dropdown-menu .dm-highlight { color:var(--T) !important; border-top:1px solid var(--bdr); margin-top:4px; }
-.hamburger { display:none; flex-direction:column; gap:5px; cursor:pointer; padding:8px; border-radius:8px; transition:background .2s; }
-.hamburger:hover { background:var(--Tl); }
-.hamburger span { display:block; width:22px; height:2px; background:var(--N); border-radius:2px; transition:all .25s; }
-.hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
-.hamburger.open span:nth-child(2) { opacity:0; }
-.hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
 .mobile-nav { display:none; position:fixed; top:72px; left:0; right:0; background:#fff; border-bottom:1px solid var(--bdr); z-index:299; padding:16px 20px 24px; box-shadow:0 8px 24px rgba(9,28,46,.12); max-height:calc(100vh - 72px); overflow-y:auto; }
 .mobile-nav.open { display:block; }
 .mobile-nav a { display:block; padding:11px 14px; font-size:15px; font-weight:600; color:var(--text); border-radius:9px; transition:all .15s; }
@@ -187,7 +181,7 @@ footer { background:var(--N); padding-bottom:80px; }
       <a href="kontakt.html" class="nav-btn">Kontakt</a>
       <a href="https://karas-legal.amberlo.io/login/?lang=pl" class="nav-panel" target="_blank" rel="noopener">Panel Klienta</a>
     </nav>
-    <button class="hamburger" id="hamburger" aria-label="Menu" type="button"><span></span><span></span><span></span></button>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="mobileNav" aria-expanded="false" type="button"><span></span><span></span><span></span></button>
   </div>
 </header>
 <div class="mobile-nav" id="mobileNav">

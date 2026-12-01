@@ -129,18 +129,6 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 }
 
 /* Hamburger – mobile */
-.hamburger {
-  display:none; flex-direction:column; gap:5px; cursor:pointer;
-  padding:8px; border-radius:8px; transition:background .2s;
-}
-.hamburger:hover { background:var(--Tl); }
-.hamburger span {
-  display:block; width:22px; height:2px;
-  background:var(--N); border-radius:2px; transition:all .25s;
-}
-.hamburger.open span:nth-child(1) { transform:translateY(7px) rotate(45deg); }
-.hamburger.open span:nth-child(2) { opacity:0; }
-.hamburger.open span:nth-child(3) { transform:translateY(-7px) rotate(-45deg); }
 
 /* Mobile menu */
 .mobile-nav {
@@ -558,7 +546,7 @@ footer { background:var(--N); padding-bottom:80px; }
 .suk-f-photo img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;transition:transform 6s ease;}
 .suk-featured:hover .suk-f-photo img{transform:scale(1.04);}
 .suk-f-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--N) 0%,rgba(9,28,46,.82) 25%,rgba(14,48,80,.65) 60%,rgba(32,169,185,.18) 100%);}
-@media(max-width:900px){.suk-featured{grid-template-columns:1fr;}.suk-f-photo{min-height:220px;}}
+@media(max-width:900px){.suk-featured{grid-template-columns:1fr;}.suk-f-photo{display:none;}}
 @media(max-width:600px){.suk-grid{grid-template-columns:1fr;}}
 
 .suk-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:6px;}.suk-tag{font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;background:var(--bg);color:var(--mut);border:1px solid var(--bdr);}
@@ -626,9 +614,7 @@ footer { background:var(--N); padding-bottom:80px; }
       <a href="kontakt.html" class="nav-btn">Kontakt</a>
       <a href="https://karas-legal.amberlo.io/login/?lang=pl" class="nav-panel" target="_blank" rel="noopener">Panel Klienta</a>
     </nav>
-    <button class="hamburger" id="hamburger" aria-label="Menu" type="button">
-      <span></span><span></span><span></span>
-    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-controls="mobileNav" aria-expanded="false" type="button"><span></span><span></span><span></span></button>
   </div>
 </header>
 <div class="mobile-nav" id="mobileNav">
