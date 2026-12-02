@@ -437,6 +437,9 @@ footer { background:var(--N); padding-bottom:80px; }
 .panel-klienta-card p{font-size:14.5px;color:var(--mut);line-height:1.7;}
 @media(max-width:768px){.jak-statement{padding:28px 24px;}.panel-klienta-card{flex-direction:column;align-items:flex-start;}}
 
+/* Wąskie ekrany: hero nie wychodzi poza ekran */
+.sp-hero-grid>*{min-width:0;}
+@media (max-width:480px){.sp-hero .hero-chip{white-space:normal;}}
 </style>
 <link rel="stylesheet" href="mobile-nav.css">
 <link rel="stylesheet" href="mobile-fixes.css">
