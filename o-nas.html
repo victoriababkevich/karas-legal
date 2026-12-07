@@ -63,15 +63,17 @@
       {
         "@type": "Person",
         "name": "Zbigniew Karaś",
+        "url": "https://karas-legal.vercel.app/wspolnik_zbigniew-karas.html",
         "jobTitle": ["Wspólnik zarządzający", "Adwokat"],
-        "description": "Adwokat od 2006 roku. Specjalizuje się w umowach handlowych i inwestycyjnych, prawie budowlanym, sporach gospodarczych oraz ochronie własności intelektualnej.",
+        "description": "Reprezentuje przedsiębiorców przed sądami w złożonych sporach gospodarczych, m.in. w sprawach o rozliczenie inwestycji budowlanych i w konfliktach między wspólnikami. Negocjuje umowy handlowe i inwestycyjne. Pomaga właścicielom firm tworzyć struktury prawne dla przedsięwzięć biznesowych, planować sukcesję i zakładać fundacje rodzinne.",
         "worksFor": {"@type": "LegalService", "name": "Karaś Chacia i Wspólnicy", "url": "https://karas-legal.vercel.app"}
       },
       {
         "@type": "Person",
         "name": "Łukasz Chacia",
+        "url": "https://karas-legal.vercel.app/wspolnik_lukasz-chacia.html",
         "jobTitle": ["Wspólnik zarządzający", "Adwokat"],
-        "description": "Adwokat od 2013 roku, współzałożyciel kancelarii. Specjalizuje się w sporach gospodarczych, korporacyjnych i budowlanych, sprawach dotyczących subwencji PFR oraz prawie nowych technologii i ochronie danych osobowych.",
+        "description": "Specjalizuje się w prowadzeniu złożonych sporów gospodarczych, w szczególności spraw wymagających niestandardowych rozwiązań. Reprezentuje przedsiębiorców przed sądami i w negocjacjach, również w sporach z dużymi podmiotami gospodarczymi i instytucjami publicznymi.",
         "worksFor": {"@type": "LegalService", "name": "Karaś Chacia i Wspólnicy", "url": "https://karas-legal.vercel.app"}
       }
     ]
@@ -310,6 +312,11 @@ nav > a.active { color:var(--T); }
 .pcard-specs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px;}
 .pcard-spec{font-size:11.5px;font-weight:600;color:var(--mut);background:var(--bg);border:1px solid var(--bdr);padding:4px 10px;border-radius:6px;}
 .pcard-intro{font-size:14.5px;color:var(--mut);line-height:1.75;margin-bottom:22px;}
+.pcard-name a{color:inherit;}
+.pcard-name a:hover{color:var(--T);}
+.pcard-photo a{display:contents;}
+.pcard-profile-btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;font-size:13.5px;font-weight:700;color:var(--T);border:2px solid var(--T);border-radius:9px;padding:10px 18px;transition:all .2s;}
+.pcard-profile-btn:hover{background:var(--T);color:#fff;}
 .pcard-expand-btn{display:flex;align-items:center;justify-content:center;gap:6px;font-size:13.5px;font-weight:700;color:var(--T);background:none;border:2px solid var(--T);border-radius:9px;padding:10px 18px;cursor:pointer;transition:all .2s;width:100%;font-family:inherit;}
 .pcard-expand-btn:hover{background:var(--T);color:#fff;}
 .pcard-expand-btn.open{background:var(--Tl);}
@@ -596,39 +603,21 @@ footer { background:var(--N); padding-bottom:80px; }
       <!-- Zbigniew Karaś -->
       <div class="pcard">
         <div class="pcard-photo pcard-photo--portrait">
-          <img src="zbigniew_preview.png" alt="Zbigniew Karaś — Adwokat, Wspólnik zarządzający" style="transform:scale(1.09);transform-origin:bottom center;">
+          <a href="wspolnik_zbigniew-karas.html" tabindex="-1" aria-hidden="true"><img src="zbigniew_preview.png" alt="Zbigniew Karaś — Adwokat, Wspólnik zarządzający" style="transform:scale(1.09);transform-origin:bottom center;"></a>
         </div>
         <div class="pcard-body">
-          <div class="pcard-name">Zbigniew Karaś</div>
+          <div class="pcard-name"><a href="wspolnik_zbigniew-karas.html">Zbigniew Karaś</a></div>
           <div class="pcard-role">Wspólnik zarządzający · Adwokat</div>
           <div class="pcard-specs">
-            <span class="pcard-spec">Kontrakty inwestycyjne</span>
-            <span class="pcard-spec">Projekty budowlane</span>
             <span class="pcard-spec">Spory gospodarcze</span>
-            <span class="pcard-spec">Prawo spółek</span>
-            <span class="pcard-spec">Własność intelektualna</span>
+            <span class="pcard-spec">Spory budowlane</span>
+            <span class="pcard-spec">Spory korporacyjne</span>
+            <span class="pcard-spec">Kontrakty</span>
+            <span class="pcard-spec">Projekty inwestycyjne</span>
+            <span class="pcard-spec">Fundacje rodzinne</span>
           </div>
-          <p class="pcard-intro">Specjalizuje się w prawie kontraktowym i inwestycyjnym, projektach budowlanych oraz sporach gospodarczych. Od 2006 roku doradza przedsiębiorcom przy kluczowych transakcjach, negocjacjach umów i reprezentacji sądowej.</p>
-          <button class="pcard-expand-btn" data-target="bio-zbigniew">Więcej <span class="expand-arrow">↓</span></button>
-          <div class="pcard-bio" id="bio-zbigniew">
-            <p>Specjalizuje się w obsłudze prawnej przedsiębiorców, w szczególności w zakresie kontraktów handlowych i inwestycyjnych, projektów budowlanych oraz sporów gospodarczych.</p>
-            <p>Od 2006 roku doradza polskim i zagranicznym firmom przy realizacji inwestycji, negocjowaniu kluczowych umów oraz rozwiązywaniu konfliktów związanych z prowadzeniem działalności gospodarczej. W swojej pracy koncentruje się na praktycznych rozwiązaniach prawnych wspierających rozwój biznesu klientów — pomaga ograniczać ryzyka, zabezpieczać interesy w relacjach gospodarczych oraz skutecznie dochodzić praw w sytuacjach spornych.</p>
-            <p>Doradza firmom z różnych sektorów, w szczególności z branży budowlanej, IT, handlowej i usługowej. Wspiera klientów zarówno przy bieżącej działalności operacyjnej, jak i przy podejmowaniu strategicznych decyzji biznesowych. Jako wspólnik zarządzający odpowiada za rozwój kancelarii oraz nadzoruje prowadzenie kluczowych projektów i sporów realizowanych przez zespół.</p>
-            <div class="pcard-bio-section">
-              <div class="pcard-bio-label">Główne specjalizacje</div>
-              <div class="pcard-bio-item">Kontrakty handlowe i inwestycyjne — negocjacje, opiniowanie, zabezpieczanie</div>
-              <div class="pcard-bio-item">Projekty budowlane i inwestycje nieruchomościowe</div>
-              <div class="pcard-bio-item">Spory gospodarcze — realizacja kontraktów, odpowiedzialność kontraktowa, konflikty między wspólnikami</div>
-              <div class="pcard-bio-item">Prawo spółek handlowych</div>
-              <div class="pcard-bio-item">Własność intelektualna i ochrona dóbr osobistych</div>
-              <div class="pcard-bio-item">Zwalczanie nieuczciwej konkurencji</div>
-            </div>
-            <div class="pcard-bio-section">
-              <div class="pcard-bio-label">Wykształcenie</div>
-              <div class="pcard-bio-item">Wydział Prawa i Administracji, Uniwersytet Warszawski</div>
-              <div class="pcard-bio-item">Podyplomowe Studium Prawa Podatkowego WPiA UW</div>
-              <div class="pcard-bio-item">Centrum Prawa Amerykańskiego — Uniwersytet Warszawski we współpracy z University of Florida Levin College of Law (USA)</div>
-            </div>
+          <p class="pcard-intro">Reprezentuje przedsiębiorców przed sądami w&nbsp;złożonych sporach gospodarczych, m.in. w&nbsp;sprawach o&nbsp;rozliczenie inwestycji budowlanych i&nbsp;w&nbsp;konfliktach między wspólnikami. Negocjuje umowy handlowe i&nbsp;inwestycyjne. Pomaga właścicielom firm tworzyć struktury prawne dla przedsięwzięć biznesowych, planować sukcesję i&nbsp;zakładać fundacje rodzinne.</p>
+          <a href="wspolnik_zbigniew-karas.html" class="pcard-profile-btn">Zobacz pełny profil →</a>
             <div class="pcard-contacts">
               <a href="mailto:zbigniew.karas@karas-chacia.com" class="pcard-contact">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -639,44 +628,25 @@ footer { background:var(--N); padding-bottom:80px; }
                 LinkedIn
               </a>
             </div>
-          </div>
         </div>
       </div>
 
       <!-- Łukasz Chacia -->
       <div class="pcard">
         <div class="pcard-photo pcard-photo--portrait">
-          <img src="lukasz_preview.png" alt="Łukasz Chacia — Adwokat, Wspólnik zarządzający">
+          <a href="wspolnik_lukasz-chacia.html" tabindex="-1" aria-hidden="true"><img src="lukasz_preview.png" alt="Łukasz Chacia — Adwokat, Wspólnik zarządzający"></a>
         </div>
         <div class="pcard-body">
-          <div class="pcard-name">Łukasz Chacia</div>
+          <div class="pcard-name"><a href="wspolnik_lukasz-chacia.html">Łukasz Chacia</a></div>
           <div class="pcard-role">Wspólnik zarządzający · Adwokat</div>
           <div class="pcard-specs">
             <span class="pcard-spec">Spory gospodarcze</span>
-            <span class="pcard-spec">Spory korporacyjne</span>
             <span class="pcard-spec">Spory budowlane</span>
             <span class="pcard-spec">Nowe technologie</span>
             <span class="pcard-spec">Ochrona danych osobowych</span>
           </div>
-          <p class="pcard-intro">Specjalizuje się w prowadzeniu złożonych sporów gospodarczych, w szczególności spraw wymagających niestandardowych rozwiązań. Reprezentuje przedsiębiorców przed sądami i w negocjacjach, również w sporach z dużymi podmiotami gospodarczymi i instytucjami publicznymi.</p>
-          <button class="pcard-expand-btn" data-target="bio-lukasz">Więcej <span class="expand-arrow">↓</span></button>
-          <div class="pcard-bio" id="bio-lukasz">
-            <p>Adwokat od 2013 roku, współzałożyciel kancelarii Karaś Chacia i Wspólnicy. Prowadzi spory między wspólnikami i akcjonariuszami, sprawy dotyczące rozliczeń inwestycji i robót budowlanych oraz postępowania odszkodowawcze.</p>
-            <p>Ma szczególne doświadczenie w prowadzeniu spraw, w których strony dysponują znacząco różnymi zasobami i pozycją negocjacyjną. Reprezentuje przedsiębiorców w ponad 180 sprawach dotyczących subwencji Polskiego Funduszu Rozwoju, uzyskując w wielu z nich korzystne rozstrzygnięcia. Reprezentował również twórców przełomowych polskich technologii w sporach z inwestorami o ochronę ich praw i interesów. Prowadzi także sprawy uczestników funduszy inwestycyjnych dochodzących roszczeń w związku z utratą zainwestowanych środków oraz wykonawców budowlanych w sporach z deweloperami.</p>
-            <p>W swojej pracy dużą wagę przywiązuje do zrozumienia sytuacji klienta i poszukiwania rozwiązań wykraczających poza utarte schematy. Dąży do wypracowania porozumienia, które należycie zabezpiecza interesy klienta, a gdy nie jest to możliwe, konsekwentnie dochodzi jego roszczeń lub zdecydowanie broni go przed żądaniami drugiej strony.</p>
-            <p>Doradza również firmom technologicznym i startupom w zakresie projektów IT, własności intelektualnej i ochrony danych osobowych. Jako wspólnik zarządzający koncentruje się na prowadzeniu i koordynowaniu kluczowych postępowań sądowych oraz rozwoju specjalizacji procesowych kancelarii. Publikuje artykuły i udziela komentarzy eksperckich dla mediów.</p>
-            <div class="pcard-bio-section">
-              <div class="pcard-bio-label">Główne specjalizacje</div>
-              <div class="pcard-bio-item">Spory gospodarcze – reprezentacja sądowa i negocjacje ugodowe</div>
-              <div class="pcard-bio-item">Spory korporacyjne – konflikty między wspólnikami i akcjonariuszami</div>
-              <div class="pcard-bio-item">Spory budowlane i rozliczenia inwestycji</div>
-              <div class="pcard-bio-item">Sprawy dotyczące pomocy publicznej, w szczególności subwencji PFR</div>
-              <div class="pcard-bio-item">Prawo nowych technologii, własność intelektualna i ochrona danych osobowych</div>
-            </div>
-            <div class="pcard-bio-section">
-              <div class="pcard-bio-label">Wykształcenie</div>
-              <div class="pcard-bio-item">Wydział Prawa i Administracji, Uniwersytet Warszawski</div>
-            </div>
+          <p class="pcard-intro">Specjalizuje się w&nbsp;prowadzeniu złożonych sporów gospodarczych, w&nbsp;szczególności spraw wymagających niestandardowych rozwiązań. Reprezentuje przedsiębiorców przed sądami i&nbsp;w&nbsp;negocjacjach, również w&nbsp;sporach z&nbsp;dużymi podmiotami gospodarczymi i&nbsp;instytucjami publicznymi.</p>
+          <a href="wspolnik_lukasz-chacia.html" class="pcard-profile-btn">Zobacz pełny profil →</a>
             <div class="pcard-contacts">
               <a href="mailto:lukasz.chacia@karas-chacia.com" class="pcard-contact">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
@@ -687,7 +657,6 @@ footer { background:var(--N); padding-bottom:80px; }
                 LinkedIn
               </a>
             </div>
-          </div>
         </div>
       </div>
 
