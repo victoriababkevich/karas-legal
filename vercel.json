@@ -18,5 +18,17 @@
         }
       ]
     }
+  ],
+  "redirects": [
+    {
+      "source": "/polityka-prywatnosci.pdf",
+      "destination": "/polityka-prywatnosci.html",
+      "permanent": true
+    },
+    {
+      "source": "/zastrzezenia-prawne.pdf",
+      "destination": "/zastrzezenia-prawne.html",
+      "permanent": true
+    }
   ]
 }
