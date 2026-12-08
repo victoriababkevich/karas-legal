@@ -180,14 +180,15 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
   max-width:1200px; margin:0 auto; padding:100px 28px 80px;
   display:grid; grid-template-columns:1fr 390px; gap:64px; align-items:center;
 }
+h1.hero-chip { margin-top:0; line-height:inherit; }
 .hero-chip {
   display:inline-flex; align-items:center; gap:8px;
   background:rgba(32,169,185,.15); border:1px solid rgba(32,169,185,.3);
   color:var(--T); font-size:12px; font-weight:700; letter-spacing:.09em; text-transform:uppercase;
   padding:6px 14px; border-radius:20px; margin-bottom:22px;
 }
-.hero h1 { font-size:clamp(26px,3.8vw,50px); font-weight:800; line-height:1.2; color:#fff; letter-spacing:-.5px; margin-bottom:18px; }
-.hero h1 em { color:var(--T); font-style:normal; display:block; }
+.hero-title { font-size:clamp(26px,3.8vw,50px); font-weight:800; line-height:1.2; color:#fff; letter-spacing:-.5px; margin-bottom:18px; }
+.hero-title em { color:var(--T); font-style:normal; display:block; }
 .hero-sub { font-size:18px; color:rgba(255,255,255,.72); line-height:1.7; margin-bottom:22px; max-width:540px; }
 .pillars { display:flex; flex-direction:column; gap:10px; margin-bottom:40px; }
 .pill { display:flex; align-items:center; gap:10px; font-size:14.5px; font-weight:600; color:rgba(255,255,255,.9); }
@@ -329,7 +330,7 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 .spec-overlay { position:absolute; inset:0; background:linear-gradient(to top, rgba(9,28,46,.95) 0%, rgba(9,28,46,.5) 50%, rgba(9,28,46,.1) 100%); }
 .spec-content { position:relative; z-index:2; padding:24px 20px; }
 .spec-tag { font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--T); background:rgba(32,169,185,.15); border:1px solid rgba(32,169,185,.3); padding:3px 9px; border-radius:5px; display:inline-block; margin-bottom:10px; }
-.spec-title { font-size:16px; font-weight:700; color:#fff; line-height:1.3; margin-bottom:8px; }
+.spec-title { margin-top:0; font-size:16px; font-weight:700; color:#fff; line-height:1.3; margin-bottom:8px; }
 .spec-arrow { font-size:13px; font-weight:700; color:var(--T); display:flex; align-items:center; gap:4px; transition:gap .2s; }
 .spec-card:hover .spec-arrow { gap:8px; }
 .spec-wide { grid-column:span 2; aspect-ratio:2/1; }
@@ -355,7 +356,7 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 .sprawa-badge { display:inline-block; font-size:10.5px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--T); background:rgba(32,169,185,.15); border:1px solid rgba(32,169,185,.3); padding:4px 10px; border-radius:6px; margin-bottom:14px; }
 .sprawa-num { font-size:46px; font-weight:800; color:#fff; line-height:1; margin-bottom:6px; }
 .sprawa-num em { color:var(--T); font-style:normal; font-size:.6em; }
-.sprawa-title { font-size:20px; font-weight:700; color:#fff; line-height:1.3; margin-bottom:10px; }
+.sprawa-title { margin-top:0; font-size:20px; font-weight:700; color:#fff; line-height:1.3; margin-bottom:10px; }
 .sprawa-desc { font-size:13.5px; color:rgba(255,255,255,.7); line-height:1.65; margin-bottom:20px; }
 .sprawa-link { display:inline-flex; align-items:center; gap:6px; font-size:14px; font-weight:700; color:var(--T); transition:gap .2s; }
 .sprawa:hover .sprawa-link { gap:10px; }
@@ -398,7 +399,7 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 .s-cat { position:absolute; top:14px; left:14px; font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:#fff; background:rgba(32,169,185,.25); border:1px solid rgba(32,169,185,.4); padding:4px 10px; border-radius:6px; backdrop-filter:blur(4px); }
 .s-body { padding:22px; flex:1; }
 .s-date { font-size:12px; color:var(--mut); margin-bottom:8px; font-weight:600; }
-.s-title { font-size:15.5px; font-weight:800; color:var(--N); line-height:1.4; margin-bottom:10px; }
+.s-title { margin-top:0; font-size:15.5px; font-weight:800; color:var(--N); line-height:1.4; margin-bottom:10px; }
 .s-photo { display:block; }
 .s-title a { color:inherit; }
 .s-title a:hover { color:var(--T); }
@@ -499,7 +500,7 @@ footer { background:var(--N); padding-bottom:80px; }
   /* Hero */
   .hero-inner { grid-template-columns:1fr; padding:100px 20px 80px; }
   .h-card { display:none; }
-  .hero h1 { font-size:36px; }
+  .hero-title { font-size:36px; }
   .hero-sub { font-size:16px; }
   /* Sections */
   .split { grid-template-columns:1fr; gap:36px; }
@@ -545,7 +546,7 @@ footer { background:var(--N); padding-bottom:80px; }
   /* Team */
   .team-photos { grid-template-columns:1fr; }
   /* Hero */
-  .hero h1 { font-size:28px; }
+  .hero-title { font-size:28px; }
   .hero-inner { padding:80px 16px 60px; }
   .hero-btns { flex-direction:column; }
   .hero-btns .btn-t, .hero-btns .btn-g { text-align:center; }
@@ -578,7 +579,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
   .scroll-arrow { border-color:rgba(255,255,255,.45); }
 }
 @media (max-width: 768px) and (max-height: 760px) {
-  .hero h1 { font-size:24px; margin-bottom:12px; }
+  .hero-title { font-size:24px; margin-bottom:12px; }
   .hero-sub { font-size:14.5px; line-height:1.6; margin-bottom:14px; }
   .pillars { gap:7px; }
   .pill { font-size:13.5px; }
@@ -777,8 +778,8 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
   <div class="hero-overlay"></div>
   <div class="hero-inner">
     <div>
-      <div class="hero-chip">Kancelaria prawna od 2014 roku · Warszawa</div>
-      <h1>Kiedy stawką jest<br>Twoja firma,<br><em>potrzebujesz prawników,<br>którzy rozumieją biznes,<br>a nie tylko przepisy.</em></h1>
+      <h1 class="hero-chip">Kancelaria prawna dla biznesu · Warszawa · od 2014 r.</h1>
+      <p class="hero-title">Kiedy stawką jest<br>Twoja firma,<br><em>potrzebujesz prawników,<br>którzy rozumieją biznes,<br>a nie tylko przepisy.</em></p>
       <p class="hero-sub">Od ponad 12 lat wspieramy przedsiębiorców w sporach sądowych, realizacji inwestycji oraz codziennym prowadzeniu biznesu.</p>
       <div class="pillars">
         <div class="pill"><div class="pill-dot">✓</div> Bezpieczeństwo, które naprawdę odczujesz.</div>
@@ -850,7 +851,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/spory-gospodarcze.jpg" alt="Spory gospodarcze" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Spory gospodarcze</div>
+          <h3 class="spec-title">Spory gospodarcze</h3>
           <div class="spec-desc">Rozwiązuj spory gospodarcze i chroń interesy swojej firmy w konfliktach z kontrahentami.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -859,7 +860,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/inwestycje-budowlane.jpg" alt="Inwestycje budowlane" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Inwestycje budowlane i nieruchomości</div>
+          <h3 class="spec-title">Inwestycje budowlane i nieruchomości</h3>
           <div class="spec-desc">Zabezpiecz swoją inwestycję budowlaną i interesy firmy w sporach z wykonawcami lub inwestorami.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -868,7 +869,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/spory-z-pfr.jpg" alt="Spory z PFR" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Spory z PFR i pomoc publiczna</div>
+          <h3 class="spec-title">Spory z PFR i pomoc publiczna</h3>
           <div class="spec-desc">Chroń finanse swojej firmy w sporach dotyczących zwrotu subwencji PFR i pomocy publicznej.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -877,7 +878,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/umowy-inwestycyjne.jpg" alt="Umowy inwestycyjne" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Umowy inwestycyjne i projekty biznesowe</div>
+          <h3 class="spec-title">Umowy inwestycyjne i projekty biznesowe</h3>
           <div class="spec-desc">Bezpiecznie przygotuj i realizuj kluczowe umowy oraz projekty inwestycyjne.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -886,7 +887,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/fundacje-rodzinne.jpg" alt="Fundacje rodzinne" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Fundacje rodzinne i sukcesja majątku</div>
+          <h3 class="spec-title">Fundacje rodzinne i sukcesja majątku</h3>
           <div class="spec-desc">Zabezpiecz majątek rodzinny, uporządkuj sukcesję w firmie i przygotuj kolejne pokolenia do odpowiedzialnego zarządzania majątkiem dzięki odpowiednio zaprojektowanej strukturze fundacji rodzinnej.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -895,7 +896,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/konflikty-korporacyjne.jpg" alt="Konflikty korporacyjne" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Konflikty między wspólnikami</div>
+          <h3 class="spec-title">Konflikty między wspólnikami</h3>
           <div class="spec-desc">Rozwiązuj konflikty między wspólnikami i zabezpieczaj stabilność funkcjonowania oraz rozwoju spółki.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -904,7 +905,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <img src="images/prawo-it.jpg" alt="Prawo IT" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
-          <div class="spec-title">Prawo IT i projekty technologiczne</div>
+          <h3 class="spec-title">Prawo IT i projekty technologiczne</h3>
           <div class="spec-desc">Bezpiecznie realizuj projekty technologiczne i zabezpiecz interesy firmy w umowach IT.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
@@ -913,7 +914,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 20% 80%,rgba(255,255,255,.15) 0%,transparent 60%);pointer-events:none;"></div>
         <div class="spec-content" style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;height:100%;">
           <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:22px;">→</div>
-          <div class="spec-title" style="font-size:20px;margin-bottom:14px;color:#fff;">Inne obszary eksperckie</div>
+          <h3 class="spec-title" style="font-size:20px;margin-bottom:14px;color:#fff;">Inne obszary eksperckie</h3>
           <div style="font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.6;margin-bottom:28px;">Twoja sprawa nie mieści się w żadnej kategorii? Opisz ją — znajdziemy właściwego prawnika.</div>
           <div style="background:#fff;color:var(--T);font-size:14px;font-weight:800;padding:12px 24px;border-radius:10px;letter-spacing:.02em;">Zobacz wszystkie obszary →</div>
         </div>
@@ -948,7 +949,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <div class="sprawa-body">
           <div class="sprawa-badge">Aktywna · 180+ spraw</div>
           <div class="sprawa-num">180<em>+</em></div>
-          <div class="sprawa-title">Subwencje PFR</div>
+          <h3 class="sprawa-title">Subwencje PFR</h3>
           <div class="sprawa-desc">Reprezentujemy przedsiębiorców w sporach z PFR. Skutecznie odwołujemy decyzje i negocjujemy warunki zwrotu.</div>
           <a href="sprawy_subwencje-pfr.html" class="sprawa-link">Dowiedz się więcej →</a>
         </div>
@@ -958,7 +959,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <div class="sprawa-ov"></div>
         <div class="sprawa-body">
           <div class="sprawa-badge">Aktywna sprawa</div>
-          <div class="sprawa-title" style="font-size:22px;margin-bottom:10px">Fundusze W-Investments</div>
+          <h3 class="sprawa-title" style="font-size:22px;margin-bottom:10px">Fundusze W-Investments</h3>
           <div class="sprawa-desc">Wsparcie inwestorów poszkodowanych przez Dom Maklerski W-Investments. Dochodzenie roszczeń i ochrona interesów.</div>
           <a href="sprawy_w-investments.html" class="sprawa-link">Dowiedz się więcej →</a>
         </div>
@@ -968,7 +969,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <div class="sprawa-ov"></div>
         <div class="sprawa-body">
           <div class="sprawa-badge">Aktywna sprawa</div>
-          <div class="sprawa-title" style="font-size:22px;margin-bottom:10px">Odszkodowania za słupy energetyczne</div>
+          <h3 class="sprawa-title" style="font-size:22px;margin-bottom:10px">Odszkodowania za słupy energetyczne</h3>
           <div class="sprawa-desc">Dochodzenie roszczeń właścicieli nieruchomości od zakładów energetycznych za bezumowne korzystanie z gruntów.</div>
           <a href="sprawy_slupy-energetyczne.html" class="sprawa-link">Dowiedz się więcej →</a>
         </div>
@@ -1019,17 +1020,17 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
     <div class="sukcesy-grid">
       <div class="sukces">
         <a class="s-photo" href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html" tabindex="-1" aria-hidden="true"><img src="images/spory-z-pfr.jpg" alt="Prawomocna wygrana z PFR — oddalenie roszczenia o zwrot subwencji" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Korzystny wyrok</div></a>
-        <div class="s-body"><div class="s-date">Wrzesień 2026</div><div class="s-title"><a href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html">Prawomocna wygrana z PFR — sąd oddalił roszczenie o ponad 1,5 mln zł, PFR nie wniósł apelacji</a></div><div class="s-text">Sąd Okręgowy w Warszawie oddalił w całości roszczenie PFR o zwrot ponad 1,5 mln zł subwencji, oparte na negatywnej rekomendacji CBA. PFR nie wniósł apelacji — wyrok jest prawomocny.</div></div>
+        <div class="s-body"><div class="s-date">Wrzesień 2026</div><h3 class="s-title"><a href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html">Prawomocna wygrana z PFR — sąd oddalił roszczenie o ponad 1,5 mln zł, PFR nie wniósł apelacji</a></h3><div class="s-text">Sąd Okręgowy w Warszawie oddalił w całości roszczenie PFR o zwrot ponad 1,5 mln zł subwencji, oparte na negatywnej rekomendacji CBA. PFR nie wniósł apelacji — wyrok jest prawomocny.</div></div>
         <a href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html" class="s-foot">Czytaj więcej →</a>
       </div>
       <div class="sukces">
         <a class="s-photo" href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html" tabindex="-1" aria-hidden="true"><img src="images/spory-gospodarcze.jpg" alt="Odzyskanie wynagrodzenia za roboty budowlane" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Odzyskane należności</div></a>
-        <div class="s-body"><div class="s-date">Październik 2024</div><div class="s-title"><a href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html">Odzyskanie ponad 2,3 mln zł niezapłaconego wynagrodzenia za roboty budowlane</a></div><div class="s-text">Skuteczne dochodzenie wynagrodzenia generalnego wykonawcy od inwestora, który odmówił zapłaty za zakończone prace, powołując się na rzekome wady. Sprawa zakończona ugodą sądową.</div></div>
+        <div class="s-body"><div class="s-date">Październik 2024</div><h3 class="s-title"><a href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html">Odzyskanie ponad 2,3 mln zł niezapłaconego wynagrodzenia za roboty budowlane</a></h3><div class="s-text">Skuteczne dochodzenie wynagrodzenia generalnego wykonawcy od inwestora, który odmówił zapłaty za zakończone prace, powołując się na rzekome wady. Sprawa zakończona ugodą sądową.</div></div>
         <a href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html" class="s-foot">Czytaj więcej →</a>
       </div>
       <div class="sukces">
         <a class="s-photo" href="sukces_fundacja-rodzinna-45-mln-maj-2026.html" tabindex="-1" aria-hidden="true"><img src="images/fundacje-rodzinne.jpg" alt="Założenie fundacji rodzinnej i ochrona majątku" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Zrealizowany projekt</div></a>
-        <div class="s-body"><div class="s-date">Maj 2026</div><div class="s-title"><a href="sukces_fundacja-rodzinna-45-mln-maj-2026.html">Założenie fundacji rodzinnej — majątek 45 mln zł objęty ochroną sukcesyjną</a></div><div class="s-text">Kompleksowe przeprowadzenie procesu tworzenia fundacji rodzinnej zapewniające ochronę majątku i sprawną sukcesję.</div></div>
+        <div class="s-body"><div class="s-date">Maj 2026</div><h3 class="s-title"><a href="sukces_fundacja-rodzinna-45-mln-maj-2026.html">Założenie fundacji rodzinnej — majątek 45 mln zł objęty ochroną sukcesyjną</a></h3><div class="s-text">Kompleksowe przeprowadzenie procesu tworzenia fundacji rodzinnej zapewniające ochronę majątku i sprawną sukcesję.</div></div>
         <a href="sukces_fundacja-rodzinna-45-mln-maj-2026.html" class="s-foot">Czytaj więcej →</a>
       </div>
     </div>
