@@ -3,21 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Karaś Chacia i Wspólnicy — Kancelaria prawna</title>
+<title>Kancelaria dla biznesu Warszawa – spory, PFR | Karaś Chacia</title>
   <!-- SEO -->
   <meta name="description" content="Kancelaria Karaś Chacia i Wspólnicy z Warszawy. Od 2014 r. obsługujemy firmy z całej Polski i klientów zagranicznych: spory gospodarcze, inwestycje, umowy, PFR.">
   <link rel="canonical" href="https://karas-legal.vercel.app/">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
-  <meta property="og:title" content="Karaś Chacia i Wspólnicy — Kancelaria prawna | Warszawa">
+  <meta property="og:title" content="Kancelaria dla biznesu Warszawa – spory, PFR | Karaś Chacia">
   <meta property="og:description" content="Kancelaria dla biznesu z Warszawy: spory gospodarcze, inwestycje i umowy. Obsługujemy firmy z całej Polski oraz klientów zagranicznych działających w Polsce.">
   <meta property="og:url" content="https://karas-legal.vercel.app/">
-  <meta property="og:image" content="https://karas-legal.vercel.app/KARA%C5%9A%20CHACIA%20LEGAL.JPG">
+  <meta property="og:image" content="https://karas-legal.vercel.app/images/og/og-default.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Karaś Chacia i Wspólnicy — kancelaria dla biznesu, Warszawa">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Karaś Chacia i Wspólnicy — Kancelaria prawna | Warszawa">
+  <meta name="twitter:title" content="Kancelaria dla biznesu Warszawa – spory, PFR | Karaś Chacia">
   <meta name="twitter:description" content="Kancelaria dla biznesu z Warszawy: spory gospodarcze, inwestycje i umowy. Obsługujemy firmy z całej Polski oraz klientów zagranicznych działających w Polsce.">
+  <meta name="twitter:image" content="https://karas-legal.vercel.app/images/og/og-default.jpg">
 <link rel="preload" href="fonts/plus-jakarta-sans-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/plus-jakarta-sans-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts.css">
@@ -540,8 +544,8 @@ footer { background:var(--N); padding-bottom:80px; }
   .sec { padding:48px 0; }
 }
 
-.spec-card[onclick]{cursor:pointer;}
-.spec-card[onclick]:hover{transform:translateY(-4px);}
+a.spec-card{display:flex;text-decoration:none;color:inherit;}
+a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
 
 /* Hero na telefonie: dokładnie jeden ekran pod nagłówkiem, plakietka u góry, "Przewiń" nad dolnym paskiem */
 @media (max-width: 768px) {
@@ -824,7 +828,7 @@ footer { background:var(--N); padding-bottom:80px; }
     <h2 class="stitle">Główne specjalizacje</h2>
     <p class="ssub">Kompleksowa obsługa prawna dla biznesu — od bieżącego doradztwa po prowadzenie sporów sądowych.</p>
     <div class="spec-grid">
-      <div class="spec-card" onclick="location.href='spec_spory-gospodarcze.html'" style="cursor:pointer">
+      <a class="spec-card" href="spec_spory-gospodarcze.html">
         <img src="images/spory-gospodarcze.jpg" alt="Spory gospodarcze" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -832,8 +836,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Rozwiązuj spory gospodarcze i chroń interesy swojej firmy w konfliktach z kontrahentami.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card" onclick="location.href='spec_inwestycje-budowlane.html'" style="cursor:pointer">
+      </a>
+      <a class="spec-card" href="spec_inwestycje-budowlane.html">
         <img src="images/inwestycje-budowlane.jpg" alt="Inwestycje budowlane" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -841,8 +845,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Zabezpiecz swoją inwestycję budowlaną i interesy firmy w sporach z wykonawcami lub inwestorami.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card" onclick="location.href='spec_spory-pfr.html'" style="cursor:pointer">
+      </a>
+      <a class="spec-card" href="spec_spory-pfr.html">
         <img src="images/spory-z-pfr.jpg" alt="Spory z PFR" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -850,8 +854,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Chroń finanse swojej firmy w sporach dotyczących zwrotu subwencji PFR i pomocy publicznej.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card" onclick="location.href='spec_umowy-inwestycyjne.html'" style="cursor:pointer">
+      </a>
+      <a class="spec-card" href="spec_umowy-inwestycyjne.html">
         <img src="images/umowy-inwestycyjne.jpg" alt="Umowy inwestycyjne" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -859,8 +863,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Bezpiecznie przygotuj i realizuj kluczowe umowy oraz projekty inwestycyjne.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card" onclick="location.href='spec_fundacje-rodzinne.html'" style="cursor:pointer">
+      </a>
+      <a class="spec-card" href="spec_fundacje-rodzinne.html">
         <img src="images/fundacje-rodzinne.jpg" alt="Fundacje rodzinne" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -868,8 +872,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Zabezpiecz majątek rodzinny, uporządkuj sukcesję w firmie i przygotuj kolejne pokolenia do odpowiedzialnego zarządzania majątkiem dzięki odpowiednio zaprojektowanej strukturze fundacji rodzinnej.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card" onclick="location.href='spec_konflikty-wspolnicy.html'" style="cursor:pointer">
+      </a>
+      <a class="spec-card" href="spec_konflikty-wspolnicy.html">
         <img src="images/konflikty-korporacyjne.jpg" alt="Konflikty korporacyjne" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -877,8 +881,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Rozwiązuj konflikty między wspólnikami i zabezpieczaj stabilność funkcjonowania oraz rozwoju spółki.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card" onclick="location.href='spec_prawo-it.html'" style="cursor:pointer">
+      </a>
+      <a class="spec-card" href="spec_prawo-it.html">
         <img src="images/prawo-it.jpg" alt="Prawo IT" loading="lazy">
         <div class="spec-overlay"></div>
         <div class="spec-content">
@@ -886,8 +890,8 @@ footer { background:var(--N); padding-bottom:80px; }
           <div class="spec-desc">Bezpiecznie realizuj projekty technologiczne i zabezpiecz interesy firmy w umowach IT.</div>
           <div class="spec-arrow">Szczegóły →</div>
         </div>
-      </div>
-      <div class="spec-card spec-card-cta" onclick="location.href='pozostale-obszary.html'" style="cursor:pointer;background:var(--T);border:3px solid var(--T);">
+      </a>
+      <a class="spec-card spec-card-cta" href="pozostale-obszary.html" style="background:var(--T);border:3px solid var(--T);">
         <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 20% 80%,rgba(255,255,255,.15) 0%,transparent 60%);pointer-events:none;"></div>
         <div class="spec-content" style="position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;justify-content:center;height:100%;">
           <div style="width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.2);border:2px solid rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;font-size:28px;margin-bottom:22px;">→</div>
@@ -895,7 +899,7 @@ footer { background:var(--N); padding-bottom:80px; }
           <div style="font-size:13.5px;color:rgba(255,255,255,.85);line-height:1.6;margin-bottom:28px;">Twoja sprawa nie mieści się w żadnej kategorii? Opisz ją — znajdziemy właściwego prawnika.</div>
           <div style="background:#fff;color:var(--T);font-size:14px;font-weight:800;padding:12px 24px;border-radius:10px;letter-spacing:.02em;">Zobacz wszystkie obszary →</div>
         </div>
-      </div>
+      </a>
     </div>
   </div>
 </section>
