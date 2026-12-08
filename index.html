@@ -399,6 +399,24 @@ nav > a:hover, .dropdown > a:hover { color:var(--T); background:var(--Tl); }
 .s-body { padding:22px; flex:1; }
 .s-date { font-size:12px; color:var(--mut); margin-bottom:8px; font-weight:600; }
 .s-title { font-size:15.5px; font-weight:800; color:var(--N); line-height:1.4; margin-bottom:10px; }
+.s-photo { display:block; }
+.s-title a { color:inherit; }
+.s-title a:hover { color:var(--T); }
+.s-title a:focus-visible, .s-foot:focus-visible { outline:3px solid var(--T); outline-offset:2px; border-radius:4px; }
+/* ══ NAJNOWSZE PUBLIKACJE ══ */
+.pub-grid-home { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:52px; }
+.pub-card { background:#fff; border:1.5px solid var(--bdr); border-radius:18px; overflow:hidden; transition:all .25s; display:flex; flex-direction:column; }
+.pub-card:hover { box-shadow:0 12px 36px rgba(9,28,46,.1); transform:translateY(-2px); border-color:var(--T); }
+.pub-body { padding:24px; flex:1; }
+.pub-tag { font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; color:var(--T); margin-bottom:4px; }
+.pub-area { font-size:10px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:var(--mut); margin-bottom:10px; }
+.pub-title { font-size:16px; font-weight:800; color:var(--N); line-height:1.4; margin-bottom:10px; }
+.pub-title a:hover { color:var(--T); }
+.pub-desc { font-size:13.5px; color:var(--mut); line-height:1.65; }
+.pub-foot { padding:14px 24px; border-top:1px solid var(--bdr); display:flex; justify-content:space-between; align-items:center; gap:12px; font-size:12.5px; color:var(--mut); }
+.pub-read { font-weight:700; color:var(--T); white-space:nowrap; display:flex; align-items:center; gap:4px; transition:gap .2s; }
+.pub-card:hover .pub-read { gap:8px; }
+.pub-title a:focus-visible, .pub-read:focus-visible { outline:3px solid var(--T); outline-offset:2px; border-radius:4px; }
 .s-text { font-size:13.5px; color:var(--mut); line-height:1.65; }
 .s-foot { padding:14px 22px; border-top:1px solid var(--bdr); font-size:13px; font-weight:700; color:var(--T); display:flex; align-items:center; gap:6px; transition:gap .2s; }
 .sukces:hover .s-foot { gap:10px; }
@@ -468,6 +486,7 @@ footer { background:var(--N); padding-bottom:80px; }
   .f-top { grid-template-columns:1fr 1fr; }
   .onas-split { grid-template-columns:1fr; gap:40px; }
   .sukcesy-grid { grid-template-columns:repeat(2,1fr); }
+  .pub-grid-home { grid-template-columns:repeat(2,1fr); }
   .pub-grid { grid-template-columns:repeat(2,1fr); }
 }
 
@@ -491,6 +510,7 @@ footer { background:var(--N); padding-bottom:80px; }
   .stat { border-bottom:1px solid rgba(255,255,255,.06); }
   .sprawy-grid { grid-template-columns:1fr; }
   .sukcesy-grid { grid-template-columns:1fr; }
+  .pub-grid-home { grid-template-columns:1fr; }
   .pub-grid { grid-template-columns:1fr; }
   /* Logo slider */
   .logos-track { gap:36px; }
@@ -1000,22 +1020,70 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
     <p class="ssub">Korzystne wyroki, zawarte ugody, odzyskane należności i ważne wydarzenia z życia kancelarii.</p>
     <div class="sukcesy-grid">
       <div class="sukces">
-        <div class="s-photo"><img src="images/spory-z-pfr.jpg" alt="Prawomocna wygrana z PFR — oddalenie roszczenia o zwrot subwencji" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Korzystny wyrok</div></div>
-        <div class="s-body"><div class="s-date">Wrzesień 2026</div><div class="s-title">Prawomocna wygrana z PFR — sąd oddalił roszczenie o ponad 1,5 mln zł, PFR nie wniósł apelacji</div><div class="s-text">Sąd Okręgowy w Warszawie oddalił w całości roszczenie PFR o zwrot ponad 1,5 mln zł subwencji, oparte na negatywnej rekomendacji CBA. PFR nie wniósł apelacji — wyrok jest prawomocny.</div></div>
+        <a class="s-photo" href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html" tabindex="-1" aria-hidden="true"><img src="images/spory-z-pfr.jpg" alt="Prawomocna wygrana z PFR — oddalenie roszczenia o zwrot subwencji" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Korzystny wyrok</div></a>
+        <div class="s-body"><div class="s-date">Wrzesień 2026</div><div class="s-title"><a href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html">Prawomocna wygrana z PFR — sąd oddalił roszczenie o ponad 1,5 mln zł, PFR nie wniósł apelacji</a></div><div class="s-text">Sąd Okręgowy w Warszawie oddalił w całości roszczenie PFR o zwrot ponad 1,5 mln zł subwencji, oparte na negatywnej rekomendacji CBA. PFR nie wniósł apelacji — wyrok jest prawomocny.</div></div>
         <a href="sukces_prawomocna-wygrana-pfr-cba-wrzesien-2026.html" class="s-foot">Czytaj więcej →</a>
       </div>
       <div class="sukces">
-        <div class="s-photo"><img src="images/spory-gospodarcze.jpg" alt="Odzyskanie wynagrodzenia za roboty budowlane" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Odzyskane należności</div></div>
-        <div class="s-body"><div class="s-date">Październik 2024</div><div class="s-title">Odzyskanie ponad 2,3 mln zł niezapłaconego wynagrodzenia za roboty budowlane</div><div class="s-text">Skuteczne dochodzenie wynagrodzenia generalnego wykonawcy od inwestora, który odmówił zapłaty za zakończone prace, powołując się na rzekome wady. Sprawa zakończona ugodą sądową.</div></div>
-        <a href="sukcesy.html" class="s-foot">Czytaj więcej →</a>
+        <a class="s-photo" href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html" tabindex="-1" aria-hidden="true"><img src="images/spory-gospodarcze.jpg" alt="Odzyskanie wynagrodzenia za roboty budowlane" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Odzyskane należności</div></a>
+        <div class="s-body"><div class="s-date">Październik 2024</div><div class="s-title"><a href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html">Odzyskanie ponad 2,3 mln zł niezapłaconego wynagrodzenia za roboty budowlane</a></div><div class="s-text">Skuteczne dochodzenie wynagrodzenia generalnego wykonawcy od inwestora, który odmówił zapłaty za zakończone prace, powołując się na rzekome wady. Sprawa zakończona ugodą sądową.</div></div>
+        <a href="sukces_wynagrodzenie-budowlane-2-3-mln-2024.html" class="s-foot">Czytaj więcej →</a>
       </div>
       <div class="sukces">
-        <div class="s-photo"><img src="images/fundacje-rodzinne.jpg" alt="Założenie fundacji rodzinnej i ochrona majątku" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Zrealizowany projekt</div></div>
-        <div class="s-body"><div class="s-date">10 maja 2026</div><div class="s-title">Założenie fundacji rodzinnej — majątek 45 mln zł objęty ochroną sukcesyjną</div><div class="s-text">Kompleksowe przeprowadzenie procesu tworzenia fundacji rodzinnej zapewniające ochronę majątku i sprawną sukcesję.</div></div>
-        <a href="sukcesy.html" class="s-foot">Czytaj więcej →</a>
+        <a class="s-photo" href="sukces_fundacja-rodzinna-45-mln-maj-2026.html" tabindex="-1" aria-hidden="true"><img src="images/fundacje-rodzinne.jpg" alt="Założenie fundacji rodzinnej i ochrona majątku" loading="lazy"><div class="s-photo-ov"></div><div class="s-cat">Zrealizowany projekt</div></a>
+        <div class="s-body"><div class="s-date">Maj 2026</div><div class="s-title"><a href="sukces_fundacja-rodzinna-45-mln-maj-2026.html">Założenie fundacji rodzinnej — majątek 45 mln zł objęty ochroną sukcesyjną</a></div><div class="s-text">Kompleksowe przeprowadzenie procesu tworzenia fundacji rodzinnej zapewniające ochronę majątku i sprawną sukcesję.</div></div>
+        <a href="sukces_fundacja-rodzinna-45-mln-maj-2026.html" class="s-foot">Czytaj więcej →</a>
       </div>
     </div>
     <div class="flex-c"><a href="sukcesy.html" class="btn-n">Zobacz wszystkie sukcesy i aktualności →</a></div>
+  </div>
+</section>
+
+<!-- NAJNOWSZE PUBLIKACJE -->
+<section class="sec" id="publikacje">
+  <div class="w">
+    <div class="slabel">Wiedza</div>
+    <h2 class="stitle">Najnowsze publikacje</h2>
+    <p class="ssub">Komentarze eksperckie wspólników kancelarii dla mediów: prawo, podatki i nowe technologie z perspektywy przedsiębiorców.</p>
+    <div class="pub-grid-home">
+      <div class="pub-card">
+        <div class="pub-body">
+          <div class="pub-tag">W mediach</div>
+          <div class="pub-area">Prawo IT / Krypto</div>
+          <h3 class="pub-title"><a href="aktualnosci_mica-casp-kryptoaktywa.html">Rynek kryptoaktywów po MiCA – wymogi licencyjne CASP i nowe ryzyka</a></h3>
+          <p class="pub-desc">Zmiany w unijnych regulacjach rynku kryptoaktywów stawiają przed giełdami i innymi dostawcami usług nowe wymagania dotyczące zezwoleń i organizacji działalności.</p>
+        </div>
+        <div class="pub-foot">
+          <span>DGP · 4 maja 2026</span>
+          <a href="aktualnosci_mica-casp-kryptoaktywa.html" class="pub-read" aria-label="Czytaj: Rynek kryptoaktywów po MiCA">Czytaj →</a>
+        </div>
+      </div>
+      <div class="pub-card">
+        <div class="pub-body">
+          <div class="pub-tag">W mediach</div>
+          <div class="pub-area">Prawo IT / Krypto</div>
+          <h3 class="pub-title"><a href="aktualnosci_zondacrypto-prawa-klientow.html">Zondacrypto – jak dochodzić swoich praw? Łukasz Chacia dla DGP i Prawo.pl</a></h3>
+          <p class="pub-desc">Problemy klientów giełdy Zondacrypto z dostępem do aktywów wywołały pytania o sposoby ochrony swoich praw, dokumentowanie roszczeń i skuteczne działania przed organami ścigania oraz sądami.</p>
+        </div>
+        <div class="pub-foot">
+          <span>DGP / Prawo.pl · 28 kwietnia 2026</span>
+          <a href="aktualnosci_zondacrypto-prawa-klientow.html" class="pub-read" aria-label="Czytaj: Zondacrypto – jak dochodzić swoich praw?">Czytaj →</a>
+        </div>
+      </div>
+      <div class="pub-card">
+        <div class="pub-body">
+          <div class="pub-tag">W mediach</div>
+          <div class="pub-area">Prawo podatkowe</div>
+          <h3 class="pub-title"><a href="aktualnosci_podatek-pustostanow.html">Podatek od pustostanów – Łukasz Chacia dla Business Insider i Infor.pl</a></h3>
+          <p class="pub-desc">Czy gmina może stosować wyższą stawkę podatku od nieruchomości do niezamieszkałego lokalu? Łukasz Chacia analizuje podstawy prawne podwyższonego opodatkowania mieszkań oraz granice działania samorządów.</p>
+        </div>
+        <div class="pub-foot">
+          <span>Business Insider / Infor.pl · 24 kwietnia 2026</span>
+          <a href="aktualnosci_podatek-pustostanow.html" class="pub-read" aria-label="Czytaj: Podatek od pustostanów">Czytaj →</a>
+        </div>
+      </div>
+    </div>
+    <div class="flex-c"><a href="publikacje.html" class="btn-n">Wszystkie publikacje →</a></div>
   </div>
 </section>
 
@@ -1202,15 +1270,7 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
         <li><a href="sprawy_slupy-energetyczne.html">Słupy energetyczne</a></li>
       </ul>
     </div>
-    <div class="f-col">
-      <h4>Kancelaria</h4>
-      <ul>
-        <li><a href="o-nas.html">O nas</a></li>
-        <li><a href="sukcesy.html">Sukcesy</a></li>
-        <li><a href="kontakt.html">Kontakt</a></li>
-        <li><a href="kariera.html">Kariera</a></li>
-      </ul>
-    </div>
+    <div class="f-col"><h4>Kancelaria</h4><ul><li><a href="o-nas.html">O nas</a></li><li><a href="sukcesy.html">Sukcesy</a></li><li><a href="publikacje.html">Publikacje</a></li><li><a href="kontakt.html">Kontakt</a></li><li><a href="kariera.html">Kariera</a></li></ul></div>
   </div>
   <div class="f-bottom">
     <div style="display:flex;flex-direction:column;gap:4px;">
