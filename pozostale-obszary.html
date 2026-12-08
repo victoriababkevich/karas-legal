@@ -158,10 +158,11 @@ footer { background:var(--N); padding-bottom:80px; }
 .sp-hero::before { content:''; position:absolute; inset:0; background:radial-gradient(ellipse at 70% 40%,rgba(32,169,185,.15) 0%,transparent 60%); pointer-events:none; z-index:2; }
 .sp-hero-inner { max-width:1200px; margin:0 auto; padding:0 28px; position:relative; z-index:3; display:grid; grid-template-columns:1fr 340px; gap:64px; align-items:center; }
 .sp-hero-left { grid-column:1; }
-.breadcrumb { font-size:13px; color:rgba(255,255,255,.4); margin-bottom:22px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
-.breadcrumb a { color:rgba(255,255,255,.5); transition:color .2s; }
+.breadcrumb { font-size:13px; color:rgba(255,255,255,.72); margin-bottom:22px; display:flex; align-items:center; gap:8px; flex-wrap:wrap; }
+.breadcrumb a{color:rgba(255,255,255,.85);text-decoration:underline;text-underline-offset:3px;transition:color .2s;}
 .breadcrumb a:hover { color:var(--T); }
-.breadcrumb .bc-sep { color:rgba(255,255,255,.2); }
+.breadcrumb .bc-sep{color:rgba(255,255,255,.6);}
+.breadcrumb > span:last-child{color:#fff;font-weight:600;}
 .sp-hero h1 { font-size:46px; font-weight:800; color:#fff; line-height:1.15; letter-spacing:-.5px; margin:16px 0 20px; }
 .sp-hero h1 em { color:var(--T); font-style:normal; }
 .sp-hero-sub { font-size:18px; color:rgba(255,255,255,.7); line-height:1.7; }
