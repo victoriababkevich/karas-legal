@@ -171,6 +171,7 @@ nav > a.active { color:var(--T); }
 .pub-featured-meta{font-size:13px;color:rgba(255,255,255,.35);font-weight:500;}
 .pub-featured-btn{display:inline-flex;align-items:center;gap:8px;background:var(--T);color:#fff;font-size:14px;font-weight:700;padding:12px 26px;border-radius:10px;transition:all .2s;}
 .pub-featured-btn:hover{background:var(--Td);gap:12px;}
+.pub-featured.hidden,.pub-card.hidden{display:none!important;}
 .pub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:8px;}
 .pub-card{background:#fff;border:1.5px solid var(--bdr);border-radius:18px;overflow:hidden;transition:all .25s;display:flex;flex-direction:column;}
 .pub-card:hover{box-shadow:0 12px 36px rgba(9,28,46,.1);transform:translateY(-2px);border-color:var(--T);}
@@ -377,13 +378,13 @@ footer { background:var(--N); padding-bottom:80px; }
     <p class="ssub">Komentujemy zmiany w&nbsp;przepisach, analizujemy orzecznictwo i&nbsp;dzielimy się wiedzą przydatną przedsiębiorcom w&nbsp;codziennym prowadzeniu biznesu.</p>
 
     <div class="pub-filters">
-      <button class="pub-filter active" data-filter="all">Wszystkie</button>
-      <button class="pub-filter" data-filter="w-mediach">W&nbsp;mediach</button>
-      <button class="pub-filter" data-filter="komentarz-prawny">Komentarze prawne</button>
-      <button class="pub-filter" data-filter="poradnik">Poradniki</button>
+      <button class="pub-filter active" data-filter="all" aria-pressed="true">Wszystkie</button>
+      <button class="pub-filter" data-filter="w-mediach" aria-pressed="false">W&nbsp;mediach</button>
+      <button class="pub-filter" data-filter="komentarz-prawny" aria-pressed="false">Komentarze prawne</button>
+      <button class="pub-filter" data-filter="poradnik" aria-pressed="false">Poradniki</button>
     </div>
 
-      <div class="pub-featured">
+      <div class="pub-featured" data-type="w-mediach">
         <div class="pub-featured-content">
           <div class="pub-featured-label">W&nbsp;mediach</div>
           <h2>Rynek kryptoaktywów po&nbsp;MiCA&nbsp;– wymogi licencyjne CASP i&nbsp;nowe ryzyka</h2>
@@ -709,6 +710,23 @@ footer { background:var(--N); padding-bottom:80px; }
   });
 </script>
 
+<script>
+(function(){
+  var filters=document.querySelectorAll('.pub-filter');
+  var items=document.querySelectorAll('.pub-featured,.pub-card');
+  filters.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filters.forEach(function(b){b.classList.remove('active');b.setAttribute('aria-pressed','false');});
+      btn.classList.add('active');btn.setAttribute('aria-pressed','true');
+      var f=btn.dataset.filter;
+      items.forEach(function(el){
+        var types=(el.dataset.type||'').split(',').map(function(t){return t.trim();});
+        el.classList.toggle('hidden',!(f==='all'||types.indexOf(f)>-1));
+      });
+    });
+  });
+})();
+</script>
 <script src="mobile-nav.js"></script>
 </body>
 </html>
