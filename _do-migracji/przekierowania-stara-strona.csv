@@ -1,0 +1,61 @@
+stary_adres;nowy_adres;dopasowanie;uwagi
+/;/;dokładne;
+/aktualnosci;/publikacje.html;dokładne;
+/strony/o_nas;/o-nas.html;dokładne;
+/zespol;/o-nas.html#zespol;dokładne;
+/referencje;/o-nas.html#zaufali-nam;dokładne;
+/kontakt;/kontakt.html;dokładne;
+/kontakt/warszawa;/kontakt.html;dokładne;
+/kontakt/krakow;/kontakt.html;zastępcze;DECYZJA K: czy biura w Krakowie/Gdańsku/Wrocławiu nadal istnieją (nowa strona ma tylko Warszawę)
+/kontakt/gdansk;/kontakt.html;zastępcze;jw.
+/kontakt/wroclaw;/kontakt.html;zastępcze;jw.
+/strony/kariera;/kariera.html;dokładne;
+/strony/https:/karas-legal.com/strony/kariera;/kariera.html;dokładne;błędny link ze starej strony, ale działa i może być zaindeksowany
+/login;https://karas-legal.amberlo.io/login/?lang=pl;dokładne;Panel Klienta = Amberlo
+/rejestracja;https://karas-legal.amberlo.io/login/?lang=pl;dokładne;Panel Klienta = Amberlo
+/strony/regulamin;/zastrzezenia-prawne.html;zastępcze;regulamin starych kont; do potwierdzenia
+/strony/specjalizacje;/#specjalizacje;dokładne;
+/strony/specjalizacje/fundacje_rodzinne;/spec_fundacje-rodzinne.html;dokładne;
+/strony/specjalizacje/prawo_autorskie__wlasnosci_intelektualnej_i_przemyslowej_oraz_nowe_technologie;/spec_prawo-it.html;dokładne;
+/strony/specjalizacje/prawo_budowlane_i_nieruchomosci;/spec_inwestycje-budowlane.html;dokładne;
+/strony/specjalizacje/prawo_handlowe_i_gospodarcze;/spec_umowy-inwestycyjne.html;zbliżone;do potwierdzenia (alternatywa: spec_konflikty-wspolnicy)
+/strony/specjalizacje/proces_i_arbitraz;/spec_spory-gospodarcze.html;dokładne;
+/strony/specjalizacje/windykacja;/spec_spory-gospodarcze.html;zbliżone;
+/strony/specjalizacje/dane_osobowe;/pozostale-obszary.html;dokładne;RODO jest w Innych obszarach
+/strony/specjalizacje/odszkodowania;/pozostale-obszary.html;dokładne;
+/strony/specjalizacje/prawo_ochrony_konkurencji_i_konsumentow;/pozostale-obszary.html;dokładne;
+/strony/specjalizacje/restrukturyzacja;/pozostale-obszary.html;dokładne;
+/strony/specjalizacje/zamowienia_publiczbne;/pozostale-obszary.html;dokładne;literówka w starym adresie
+/strony/specjalizacje/prawo_pracy;/pozostale-obszary.html;BRAK TREŚCI;DECYZJA K: tematu nie ma na nowej stronie
+/strony/specjalizacje/prawo_podatkowe;/pozostale-obszary.html;BRAK TREŚCI;DECYZJA K: tematu nie ma na nowej stronie
+/strony/specjalizacje/prawo_administracyjne;/pozostale-obszary.html;BRAK TREŚCI;DECYZJA K: tematu nie ma na nowej stronie
+/strony/kredyty_frankowe;/pozostale-obszary.html;BRAK TREŚCI;DECYZJA K: kredyty frankowe – brak na nowej stronie
+/strony/subwencje_PFR;/sprawy_subwencje-pfr.html;dokładne;także wariant ze spacją na końcu (%20)
+/strony/w_Investments;/sprawy_w-investments.html;dokładne;
+/strony/GetBack;/pozostale-obszary.html;BRAK TREŚCI;DECYZJA K: sprawa GetBack – brak na nowej stronie
+/strony/upadlows_exdrob;/pozostale-obszary.html;BRAK TREŚCI;DECYZJA K: upadłość Exdrob – brak na nowej stronie
+/blog/post/64;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2020-06-25 Sytuacja kantorów w ramach Tarczy Finansowej PFR 1.0
+/blog/post/67;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2020-05-15 Pierwsze wątpliwości – Tarcza Finansowa PFR dla MŚP
+/blog/post/68;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2020-06-23 PFR odmawia udzielania subwencji bez podania przyczyny
+/blog/post/69;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2021-05-15 Definicja przychodów ze sprzedaży – Tarcza 1.0
+/blog/post/70;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2021-05-17 Zmiana regulaminu Tarczy Finansowej PFR 1.0
+/blog/post/71;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2021-06-11 PFR wzywa do zwrotów vs błąd w formularzach
+/blog/post/72;/publikacje.html;BRAK TREŚCI;2021-06-15 Prawo.pl – stanowisko adw. Z. Karasia (link do artykułu)
+/blog/post/73;/publikacje.html;BRAK TREŚCI;2021-07-14 DGP – właściwość drogi cywilnej, adw. Z. Karaś (link do artykułu)
+/blog/post/74;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2021-11-17 Terminy rozliczenia subwencji z Tarczy 2.0
+/blog/post/75;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2021-12-16 NSA potwierdza nasze stanowisko (DGP)
+/blog/post/76;/sprawy_w-investments.html;zbliżone;2021-12-27 W Investments – przedawnienie roszczeń wobec Raiffeisen
+/blog/post/77;/sprawy_w-investments.html;zbliżone;2021-12-31 W Investments – kolejne argumenty o przedawnieniu
+/blog/post/78;/pozostale-obszary.html;BRAK TREŚCI;2022-01-04 Zabezpieczenie roszczeń w sprawie frankowej
+/blog/post/79;/publikacje.html;BRAK TREŚCI;2022-09-15 Debata w Sejmie (IGGP)
+/blog/post/80;/publikacje.html;BRAK TREŚCI;2024-09-19 Debata IGGP
+/blog/post/81;/sprawy_subwencje-pfr.html;BRAK TREŚCI;2025-03-04 Przełomowy wyrok: pierwsze w Polsce oddalenie żądania PFR (kantor, 600 tys. zł) – WARTO PRZENIEŚĆ jako sukces
+/blog/post/82;/sukces_wygrana-pfr-oddzial-zagraniczny-1-3-mln.html;dokładne;2025-03-17
+/blog/post/83;/sukces_wygrana-pfr-kantor-1-75-mln-2025.html;dokładne;2025-05-05
+/blog/post/84;/aktualnosci_zabezpieczenie-firmy-smierc-wspolnika.html;dokładne;2025-05-07
+/blog/post/85;/sukces_wygrana-pfr-korekta-deklaracji-2025.html;dokładne;2025-06-19
+/blog/post/86;/aktualnosci_jak-odpierac-roszczenia-pfr.html;dokładne;2025-05-30
+/blog/post/87;/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html;dokładne;2026-06-22
+/blog/post/88;/sukces_sa-warszawa-pfr-kantor-vii-aga-746-25.html;dokładne;2026-06-16
+/blog/post/*;/publikacje.html;reguła ogólna;pozostałe numery wpisów (stary system zwraca 200 dla każdego numeru)
+/*;/;reguła ogólna;wszystko inne ze starej domeny – na końcu listy
