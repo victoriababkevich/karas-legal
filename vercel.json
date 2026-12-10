@@ -29,6 +29,46 @@
       "source": "/zastrzezenia-prawne.pdf",
       "destination": "/zastrzezenia-prawne.html",
       "permanent": true
+    },
+    {
+      "source": "/aktualnosci_sn-pfr-2026.html",
+      "destination": "/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_sn-pfr-2026",
+      "destination": "/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_wygrana-pfr-1-75mln.html",
+      "destination": "/sukces_wygrana-pfr-kantor-1-75-mln-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_wygrana-pfr-1-75mln",
+      "destination": "/sukces_wygrana-pfr-kantor-1-75-mln-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_wygrana-korekty-deklaracji.html",
+      "destination": "/sukces_wygrana-pfr-korekta-deklaracji-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_wygrana-korekty-deklaracji",
+      "destination": "/sukces_wygrana-pfr-korekta-deklaracji-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_oddzial-zagranicznego-przedsiebiorcy.html",
+      "destination": "/sukces_wygrana-pfr-oddzial-zagraniczny-1-3-mln.html",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci_oddzial-zagranicznego-przedsiebiorcy",
+      "destination": "/sukces_wygrana-pfr-oddzial-zagraniczny-1-3-mln.html",
+      "permanent": true
     }
   ]
 }

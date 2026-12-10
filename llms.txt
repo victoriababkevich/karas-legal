@@ -32,7 +32,7 @@ Karaś Chacia i Wspólnicy sp.k., al. Jerozolimskie 181A, 02-222 Warszawa. Spory
 - [Sukcesy](https://karas-legal.vercel.app/sukcesy.html): zanonimizowane opisy spraw zakończonych sukcesem: wyroki, ugody, transakcje i zabezpieczenia.
 - [Publikacje](https://karas-legal.vercel.app/publikacje.html): artykuły, komentarze prawne i wypowiedzi ekspertów kancelarii w mediach.
 - [Jak odpierać roszczenia PFR?](https://karas-legal.vercel.app/aktualnosci_jak-odpierac-roszczenia-pfr.html): cykl artykułów Łukasza Chaci na Infor.pl o obronie przed roszczeniami PFR.
-- [Sąd Najwyższy ponownie po stronie beneficjentów Tarczy PFR](https://karas-legal.vercel.app/aktualnosci_sn-pfr-2026.html): komentarz kancelarii do postanowienia SN w sprawie komornika.
+- [Sąd Najwyższy ponownie po stronie beneficjentów Tarczy PFR](https://karas-legal.vercel.app/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html): postanowienie SN I CSK 2106/25 — drugie odrzucenie skargi kasacyjnej PFR.
 - [Rynek kryptoaktywów po MiCA](https://karas-legal.vercel.app/aktualnosci_mica-casp-kryptoaktywa.html): Łukasz Chacia w DGP o wymogach MiCA i licencjach CASP.
 - [Jak zabezpieczyć firmę na wypadek śmierci wspólnika?](https://karas-legal.vercel.app/aktualnosci_zabezpieczenie-firmy-smierc-wspolnika.html): zabezpieczenia dla spółek na wypadek śmierci wspólnika.
 
