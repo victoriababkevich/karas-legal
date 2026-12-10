@@ -30,3 +30,10 @@ body.mn-open .float-bar{display:none !important;}
 @media (hover:hover){ .hamburger:hover{ background:var(--Tl); } }
 .hamburger:focus{ outline:none; }
 .hamburger:focus-visible{ outline:2px solid var(--T); outline-offset:2px; }
+
+/* Menu rozwijane na desktopie (header nav .dropdown) — obsługa klawiatury, wszystkie strony.
+   Podmenu otwiera się także przy fokusie z klawiatury (Tab, :focus-within; po kliknięciu myszą mobile-nav.js zdejmuje fokus, żeby podmenu nie zostawało otwarte); Escape zamyka (klasa .dd-closed z mobile-nav.js). */
+.dropdown:focus-within .dropdown-menu { display:block; }
+.dropdown:focus-within > a .arrow { transform:rotate(180deg); }
+.dropdown.dd-closed .dropdown-menu { display:none !important; }
+.dropdown.dd-closed > a .arrow { transform:none !important; }
