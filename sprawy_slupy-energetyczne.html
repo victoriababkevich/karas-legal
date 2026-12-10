@@ -681,6 +681,7 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
 </style>
 <link rel="stylesheet" href="faq.css">
 <link rel="stylesheet" href="mobile-nav.css">
+<link rel="stylesheet" href="reduced-motion.css">
 <link rel="stylesheet" href="mobile-fixes.css">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -1224,7 +1225,7 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
   $('calculate').addEventListener('click', () => {
     calc();
     const panel = document.querySelector('.cresult-panel');
-    panel.scrollIntoView({behavior:'smooth', block:'center'});
+    panel.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'center'});
     panel.style.transition = 'box-shadow .3s';
     panel.style.boxShadow = '0 0 0 3px rgba(32,169,185,.4), 0 18px 50px rgba(9,28,46,.09)';
     setTimeout(() => { panel.style.boxShadow = ''; }, 1800);

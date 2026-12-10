@@ -1,0 +1,15 @@
+/* Ograniczenie ruchu: dla osób, które w systemie wybrały „ogranicz ruch” (prefers-reduced-motion).
+   Wyłącza zapętlone animacje (pulsujący przycisk telefonu, strzałka, pasek logotypów),
+   płynne przewijanie i skraca przejścia. Plik dołączony na wszystkich stronach. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+  /* Pasek logotypów klientów: zamiast przesuwania – nieruchoma siatka, bez zdublowanych logotypów */
+  .logos-track { width: auto !important; transform: none !important; flex-wrap: wrap; justify-content: center; row-gap: 28px; }
+  .logos-track > [aria-hidden="true"] { display: none; }
+  .logos-wrap::before, .logos-wrap::after { display: none; }
+}

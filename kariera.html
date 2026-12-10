@@ -392,6 +392,7 @@ footer { background:var(--N); padding-bottom:80px; }
 
 </style>
 <link rel="stylesheet" href="mobile-nav.css">
+<link rel="stylesheet" href="reduced-motion.css">
 <link rel="stylesheet" href="mobile-fixes.css">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -620,7 +621,7 @@ footer { background:var(--N); padding-bottom:80px; }
       arrow.textContent = isOpen ? '↓' : '↑';
       btn.firstChild.textContent = isOpen ? 'Czytaj biografię ' : 'Zwiń ';
       if (!isOpen) {
-        setTimeout(() => bio.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 50);
+        setTimeout(() => bio.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' }), 50);
       }
     });
   });
