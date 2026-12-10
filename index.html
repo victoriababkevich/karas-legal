@@ -46,22 +46,6 @@ html { scroll-behavior: smooth; }
 body { font-family: "Plus Jakarta Sans", sans-serif; color: var(--text); background: var(--w); overflow-x: hidden; line-height: 1.65; }
 a { text-decoration: none; color: inherit; }
 
-/* ══ TOP BAR ══ */
-.topbar { background: var(--N); padding: 8px 0; }
-.topbar .w { max-width:1200px; margin:0 auto; padding:0 28px; display:flex; justify-content:space-between; align-items:center; }
-.topbar .left { display:flex; gap:20px; font-size:13px; font-weight:500; color:rgba(255,255,255,.75); }
-.topbar .left a { color:rgba(255,255,255,.75); transition:color .2s; }
-.topbar .left a:hover { color:var(--T); }
-.topbar .sep { color:rgba(255,255,255,.2); }
-.topbar .right { display:flex; gap:12px; align-items:center; }
-.topbar .badge {
-  background:rgba(32,169,185,.2); border:1px solid rgba(32,169,185,.35);
-  color:var(--T); font-size:11px; font-weight:700; padding:3px 10px;
-  border-radius:20px; letter-spacing:.04em;
-  transition:all .2s; cursor:pointer;
-}
-.topbar .badge:hover { background:rgba(32,169,185,.35); }
-
 /* ══ HEADER ══ */
 header {
   background:rgba(255,255,255,.97); backdrop-filter:blur(12px);
@@ -539,8 +523,6 @@ footer { background:var(--N); padding-bottom:80px; }
 }
 
 @media (max-width: 480px) {
-  /* Topbar */
-  .topbar { display:none; }
   /* Spec grid */
   .spec-grid { grid-template-columns:1fr; }
   /* Team */
@@ -1137,7 +1119,6 @@ a.spec-card:focus-visible{outline:3px solid var(--T);outline-offset:4px;}
   </div>
 </section>
 
-<!-- FOOTER -->
 <!-- FAQ -->
 <section class="faq-section">
   <div class="w">
