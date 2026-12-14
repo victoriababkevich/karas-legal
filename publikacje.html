@@ -256,6 +256,10 @@ footer { background:var(--N); padding-bottom:80px; }
   .fb-item:not(.fb-cta) { display:none; }
 }
 
+
+/* Cały kafelek publikacji jest klikalny (link w tytule rozciągnięty na kafelek) */
+.pub-card,.pub-featured{position:relative;}
+.pub-card .pub-title a::after,.pub-featured-btn::after{content:"";position:absolute;inset:0;z-index:1;}
 </style>
 <link rel="stylesheet" href="mobile-nav.css">
 <link rel="stylesheet" href="reduced-motion.css">
