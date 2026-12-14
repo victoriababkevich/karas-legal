@@ -4,8 +4,24 @@
       "source": "/(.*)",
       "headers": [
         {
-          "key": "X-Robots-Tag",
-          "value": "noindex, nofollow"
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
         }
       ]
     },
@@ -20,6 +36,677 @@
     }
   ],
   "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "^karas-legal\\.vercel\\.app$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "^karas-chacia\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/aktualnosci",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/publikacje.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/o_nas",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/o-nas.html",
+      "permanent": true
+    },
+    {
+      "source": "/zespol",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/o-nas.html#zespol",
+      "permanent": true
+    },
+    {
+      "source": "/referencje",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/o-nas.html#zaufali-nam",
+      "permanent": true
+    },
+    {
+      "source": "/kontakt",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/kontakt/warszawa",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/kontakt/krakow",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/kontakt/gdansk",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/kontakt/wroclaw",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kontakt.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/kariera",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kariera.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/https(.*)/strony/kariera",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/kariera.html",
+      "permanent": true
+    },
+    {
+      "source": "/login",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://karas-legal.amberlo.io/login/?lang=pl",
+      "permanent": true
+    },
+    {
+      "source": "/rejestracja",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://karas-legal.amberlo.io/login/?lang=pl",
+      "permanent": true
+    },
+    {
+      "source": "/strony/regulamin",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/zastrzezenia-prawne.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/#specjalizacje",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/fundacje_rodzinne",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/spec_fundacje-rodzinne.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_autorskie__wlasnosci_intelektualnej_i_przemyslowej_oraz_nowe_technologie",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/spec_prawo-it.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_budowlane_i_nieruchomosci",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/spec_inwestycje-budowlane.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_handlowe_i_gospodarcze",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/spec_umowy-inwestycyjne.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/proces_i_arbitraz",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/spec_spory-gospodarcze.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/windykacja",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/spec_spory-gospodarcze.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/dane_osobowe",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/odszkodowania",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_ochrony_konkurencji_i_konsumentow",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/restrukturyzacja",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/zamowienia_publiczbne",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_pracy",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_podatkowe",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/specjalizacje/prawo_administracyjne",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/kredyty_frankowe",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/subwencje_PFR(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sprawy_subwencje-pfr.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/w_Investments",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sprawy_w-investments.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/GetBack",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/strony/upadlows_exdrob",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/pozostale-obszary.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/64",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-kantory-tarcza-1-0-2020.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/67",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-tarcza-status-msp-2020.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/68",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-odmowa-bez-uzasadnienia-2020.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/69",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-przychody-kantorow-interpretacja-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/70",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-zmiana-regulaminu-umorzenia-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/71",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-blad-formularzy-mikroprzedsiebiorcy-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/72",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-prawopl-zbigniew-karas-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/73",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-dgp-droga-cywilna-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/74",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-tarcza-2-0-rozliczenie-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/75",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-nsa-droga-cywilna-2021.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/76",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sprawy_w-investments.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/77",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sprawy_w-investments.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/78",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_frankowicze-zabezpieczenie-bph-2022.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/79",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_iggp-debata-sejm-2022.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/80",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_iggp-debata-gastronomia-2024.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/81",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_pfr-przelomowy-wyrok-kantor-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/82",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sukces_wygrana-pfr-oddzial-zagraniczny-1-3-mln.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/83",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sukces_wygrana-pfr-kantor-1-75-mln-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/84",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_zabezpieczenie-firmy-smierc-wspolnika.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/85",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sukces_wygrana-pfr-korekta-deklaracji-2025.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/86",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/aktualnosci_jak-odpierac-roszczenia-pfr.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/87",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/88",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/sukces_sa-warszawa-pfr-kantor-vii-aga-746-25.html",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post/:id*",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/publikacje.html",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/",
+      "permanent": true
+    },
     {
       "source": "/polityka-prywatnosci.pdf",
       "destination": "/polityka-prywatnosci.html",

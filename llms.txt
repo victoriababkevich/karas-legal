@@ -6,39 +6,39 @@ Karaś Chacia i Wspólnicy sp.k., al. Jerozolimskie 181A, 02-222 Warszawa. Spory
 
 ## Specjalizacje
 
-- [Spory gospodarcze](https://karas-legal.vercel.app/spec_spory-gospodarcze.html): reprezentacja przedsiębiorców w sporach z kontrahentami, dostawcami i partnerami; dochodzenie roszczeń w sądach gospodarczych.
-- [Inwestycje budowlane i nieruchomości](https://karas-legal.vercel.app/spec_inwestycje-budowlane.html): umowy z wykonawcami, spory o roboty budowlane i nieruchomości, ochrona interesów inwestora.
-- [Spory z PFR i pomoc publiczna](https://karas-legal.vercel.app/spec_spory-pfr.html): obrona firm przed żądaniem zwrotu subwencji PFR z Tarczy 1.0 i 2.0.
-- [Umowy inwestycyjne i projekty biznesowe](https://karas-legal.vercel.app/spec_umowy-inwestycyjne.html): przygotowanie i negocjowanie umów inwestycyjnych, due diligence, term sheety i dokumentacja transakcyjna.
-- [Fundacje rodzinne i sukcesja majątku](https://karas-legal.vercel.app/spec_fundacje-rodzinne.html): zakładanie fundacji rodzinnych i planowanie sukcesji majątku.
-- [Konflikty między wspólnikami](https://karas-legal.vercel.app/spec_konflikty-wspolnicy.html): rozwiązywanie konfliktów w spółkach, mediacje, wyjście ze spółki, ochrona udziałów.
-- [Prawo IT i projekty technologiczne](https://karas-legal.vercel.app/spec_prawo-it.html): umowy IT, ochrona danych, własność intelektualna i spory technologiczne.
-- [Inne obszary eksperckie](https://karas-legal.vercel.app/pozostale-obszary.html): m.in. stała obsługa spółek, własność intelektualna, zamówienia publiczne, spory z bankami, postępowania grupowe.
+- [Spory gospodarcze](https://www.karas-chacia.com/spec_spory-gospodarcze.html): reprezentacja przedsiębiorców w sporach z kontrahentami, dostawcami i partnerami; dochodzenie roszczeń w sądach gospodarczych.
+- [Inwestycje budowlane i nieruchomości](https://www.karas-chacia.com/spec_inwestycje-budowlane.html): umowy z wykonawcami, spory o roboty budowlane i nieruchomości, ochrona interesów inwestora.
+- [Spory z PFR i pomoc publiczna](https://www.karas-chacia.com/spec_spory-pfr.html): obrona firm przed żądaniem zwrotu subwencji PFR z Tarczy 1.0 i 2.0.
+- [Umowy inwestycyjne i projekty biznesowe](https://www.karas-chacia.com/spec_umowy-inwestycyjne.html): przygotowanie i negocjowanie umów inwestycyjnych, due diligence, term sheety i dokumentacja transakcyjna.
+- [Fundacje rodzinne i sukcesja majątku](https://www.karas-chacia.com/spec_fundacje-rodzinne.html): zakładanie fundacji rodzinnych i planowanie sukcesji majątku.
+- [Konflikty między wspólnikami](https://www.karas-chacia.com/spec_konflikty-wspolnicy.html): rozwiązywanie konfliktów w spółkach, mediacje, wyjście ze spółki, ochrona udziałów.
+- [Prawo IT i projekty technologiczne](https://www.karas-chacia.com/spec_prawo-it.html): umowy IT, ochrona danych, własność intelektualna i spory technologiczne.
+- [Inne obszary eksperckie](https://www.karas-chacia.com/pozostale-obszary.html): m.in. stała obsługa spółek, własność intelektualna, zamówienia publiczne, spory z bankami, postępowania grupowe.
 
 ## Sprawy
 
-- [Subwencje PFR](https://karas-legal.vercel.app/sprawy_subwencje-pfr.html): obrona przedsiębiorców przed żądaniami zwrotu subwencji z Tarczy Finansowej PFR 1.0 i 2.0.
-- [Fundusze W-Investments](https://karas-legal.vercel.app/sprawy_w-investments.html): roszczenia inwestorów poszkodowanych przez fundusze FIZAN W-Investments, postępowania grupowe i indywidualne.
-- [Odszkodowania za słupy energetyczne](https://karas-legal.vercel.app/sprawy_slupy-energetyczne.html): wynagrodzenie za linie energetyczne i urządzenia przesyłowe na działce, z kalkulatorem roszczeń.
+- [Subwencje PFR](https://www.karas-chacia.com/sprawy_subwencje-pfr.html): obrona przedsiębiorców przed żądaniami zwrotu subwencji z Tarczy Finansowej PFR 1.0 i 2.0.
+- [Fundusze W-Investments](https://www.karas-chacia.com/sprawy_w-investments.html): roszczenia inwestorów poszkodowanych przez fundusze FIZAN W-Investments, postępowania grupowe i indywidualne.
+- [Odszkodowania za słupy energetyczne](https://www.karas-chacia.com/sprawy_slupy-energetyczne.html): wynagrodzenie za linie energetyczne i urządzenia przesyłowe na działce, z kalkulatorem roszczeń.
 
 ## Zespół
 
-- [O nas](https://karas-legal.vercel.app/o-nas.html): kancelaria, wspólnicy, zespół i zasady współpracy.
-- [Zbigniew Karaś](https://karas-legal.vercel.app/wspolnik_zbigniew-karas.html): adwokat od 2017 r., wspólnik zarządzający; od 2006 r. doradza przedsiębiorcom. Spory gospodarcze, budowlane i korporacyjne, kontrakty, projekty inwestycyjne, fundacje rodzinne.
-- [Łukasz Chacia](https://karas-legal.vercel.app/wspolnik_lukasz-chacia.html): adwokat od 2013 r., wspólnik zarządzający. Spory gospodarcze i budowlane, nowe technologie, ochrona danych osobowych; prowadzi ponad 180 spraw dotyczących subwencji PFR.
+- [O nas](https://www.karas-chacia.com/o-nas.html): kancelaria, wspólnicy, zespół i zasady współpracy.
+- [Zbigniew Karaś](https://www.karas-chacia.com/wspolnik_zbigniew-karas.html): adwokat od 2017 r., wspólnik zarządzający; od 2006 r. doradza przedsiębiorcom. Spory gospodarcze, budowlane i korporacyjne, kontrakty, projekty inwestycyjne, fundacje rodzinne.
+- [Łukasz Chacia](https://www.karas-chacia.com/wspolnik_lukasz-chacia.html): adwokat od 2013 r., wspólnik zarządzający. Spory gospodarcze i budowlane, nowe technologie, ochrona danych osobowych; prowadzi ponad 180 spraw dotyczących subwencji PFR.
 
 ## Sukcesy i publikacje
 
-- [Sukcesy](https://karas-legal.vercel.app/sukcesy.html): zanonimizowane opisy spraw zakończonych sukcesem: wyroki, ugody, transakcje i zabezpieczenia.
-- [Publikacje](https://karas-legal.vercel.app/publikacje.html): artykuły, komentarze prawne i wypowiedzi ekspertów kancelarii w mediach.
-- [Jak odpierać roszczenia PFR?](https://karas-legal.vercel.app/aktualnosci_jak-odpierac-roszczenia-pfr.html): cykl artykułów Łukasza Chaci na Infor.pl o obronie przed roszczeniami PFR.
-- [Sąd Najwyższy ponownie po stronie beneficjentów Tarczy PFR](https://karas-legal.vercel.app/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html): postanowienie SN I CSK 2106/25 — drugie odrzucenie skargi kasacyjnej PFR.
-- [Rynek kryptoaktywów po MiCA](https://karas-legal.vercel.app/aktualnosci_mica-casp-kryptoaktywa.html): Łukasz Chacia w DGP o wymogach MiCA i licencjach CASP.
-- [Jak zabezpieczyć firmę na wypadek śmierci wspólnika?](https://karas-legal.vercel.app/aktualnosci_zabezpieczenie-firmy-smierc-wspolnika.html): zabezpieczenia dla spółek na wypadek śmierci wspólnika.
+- [Sukcesy](https://www.karas-chacia.com/sukcesy.html): zanonimizowane opisy spraw zakończonych sukcesem: wyroki, ugody, transakcje i zabezpieczenia.
+- [Publikacje](https://www.karas-chacia.com/publikacje.html): artykuły, komentarze prawne i wypowiedzi ekspertów kancelarii w mediach.
+- [Jak odpierać roszczenia PFR?](https://www.karas-chacia.com/aktualnosci_jak-odpierac-roszczenia-pfr.html): cykl artykułów Łukasza Chaci na Infor.pl o obronie przed roszczeniami PFR.
+- [Sąd Najwyższy ponownie po stronie beneficjentów Tarczy PFR](https://www.karas-chacia.com/sukces_sn-pfr-icsk2106-25-czerwiec-2026.html): postanowienie SN I CSK 2106/25 — drugie odrzucenie skargi kasacyjnej PFR.
+- [Rynek kryptoaktywów po MiCA](https://www.karas-chacia.com/aktualnosci_mica-casp-kryptoaktywa.html): Łukasz Chacia w DGP o wymogach MiCA i licencjach CASP.
+- [Jak zabezpieczyć firmę na wypadek śmierci wspólnika?](https://www.karas-chacia.com/aktualnosci_zabezpieczenie-firmy-smierc-wspolnika.html): zabezpieczenia dla spółek na wypadek śmierci wspólnika.
 
 ## Kontakt
 
-- [Kontakt](https://karas-legal.vercel.app/kontakt.html): formularz kontaktowy; odpowiedź w ciągu 1 dnia roboczego.
+- [Kontakt](https://www.karas-chacia.com/kontakt.html): formularz kontaktowy; odpowiedź w ciągu 1 dnia roboczego.
 - Adres: al. Jerozolimskie 181A, 02-222 Warszawa
 - Telefon: 22 299 31 18
 - E-mail: kancelaria@karas-chacia.com

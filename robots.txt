@@ -1,0 +1,6 @@
+# Karaś Chacia i Wspólnicy — www.karas-chacia.com
+# Wszystkie roboty, w tym wyszukiwarki i asystenci AI (decyzja kancelarii: boty AI wpuszczamy).
+User-agent: *
+Allow: /
+
+Sitemap: https://www.karas-chacia.com/sitemap.xml
