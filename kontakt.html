@@ -541,6 +541,10 @@ footer { background:var(--N); padding-bottom:80px; }
 .kdisclaimer{font-size:12px;color:var(--mut);line-height:1.6;margin-top:8px;padding:12px 14px;background:var(--bg);border-radius:10px;}
 .ksuccess{display:none;background:var(--Tl);border:1.5px solid rgba(32,169,185,.3);border-radius:12px;padding:18px 20px;font-size:14px;color:var(--N);font-weight:600;margin-top:16px;}
 .ksuccess.visible{display:block;}
+.kerror{display:none;background:#fdecec;border:1.5px solid rgba(200,40,40,.3);border-radius:12px;padding:14px 18px;font-size:14px;color:#7a1414;font-weight:600;margin-top:16px;}
+.kerror.visible{display:block;}
+.kerror a{color:inherit;text-decoration:underline;}
+.khp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;}
 @media(max-width:1024px){.kontakt-wrap{grid-template-columns:1fr;} .krow2{grid-template-columns:1fr;}}
 @media(max-width:480px){.kform{padding:26px 20px;} .k-title{font-size:26px;}}
 
@@ -713,8 +717,10 @@ footer { background:var(--N); padding-bottom:80px; }
             <textarea id="kOpis" placeholder="Opisz krótko sytuację: co się wydarzyło, czego dotyczy sprawa, jakie są Twoje cele..." required></textarea>
           </div>
           <div class="kdisclaimer">Dane podane w&nbsp;formularzu będą przetwarzane w&nbsp;celu obsługi Twojego zapytania i&nbsp;kontaktu w&nbsp;jego sprawie. Szczegółowe informacje dotyczące przetwarzania danych osobowych znajdują się w <a href="polityka-prywatnosci.html" target="_blank" rel="noopener" style="color:var(--T);font-weight:600;text-decoration:underline;">Polityce Prywatności</a>.</div>
+          <div class="khp" aria-hidden="true"><label for="kWww">Nie wypełniaj tego pola</label><input type="text" id="kWww" name="www" tabindex="-1" autocomplete="off"></div>
           <button type="submit" class="ksubmit">Wyślij zapytanie →</button>
-          <div class="ksuccess" id="kSuccess">✅ Wiadomość została wysłana. Odpiszemy w&nbsp;ciągu 1&nbsp;dnia roboczego.</div>
+          <div class="kerror" id="kError" role="alert"></div>
+          <div class="ksuccess" id="kSuccess" role="status">✅ Wiadomość została wysłana. Odpiszemy w&nbsp;ciągu 1&nbsp;dnia roboczego.</div>
         </form>
       </div>
 
@@ -803,19 +809,39 @@ footer { background:var(--N); padding-bottom:80px; }
 </div>
 
 <script>
-  document.getElementById('contactForm').addEventListener('submit', function(e) {
-    e.preventDefault();
-    const imie = document.getElementById('kImie').value.trim();
-    const email = document.getElementById('kEmail').value.trim();
-    const opis = document.getElementById('kOpis').value.trim();
-    if(!imie || !email || !opis) {
-      alert('Proszę wypełnić wymagane pola: imię i nazwisko, e-mail oraz opis sprawy.');
-      return;
-    }
-    document.getElementById('kSuccess').classList.add('visible');
-    this.querySelector('.ksubmit').disabled = true;
-    this.querySelector('.ksubmit').textContent = 'Wysłano ✓';
-  });
+  (function(){
+    const form = document.getElementById('contactForm');
+    const start = Date.now();
+    const btn = form.querySelector('.ksubmit');
+    const err = document.getElementById('kError');
+    const ok = document.getElementById('kSuccess');
+    const MAIL = '<a href="mailto:kancelaria@karas-chacia.com">kancelaria@karas-chacia.com</a>';
+    function blad(msg){ err.innerHTML = msg; err.classList.add('visible'); }
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      err.classList.remove('visible');
+      const v = id => document.getElementById(id).value.trim();
+      const dane = { typ:'kontakt', imie:v('kImie'), firma:v('kFirma'), email:v('kEmail'), telefon:v('kTelefon'),
+                     kategoria:v('kKategoria'), opis:v('kOpis'), www:v('kWww'), t:Date.now()-start };
+      if(!dane.imie || !dane.email || !dane.opis) { blad('Proszę wypełnić wymagane pola: imię i&nbsp;nazwisko, e-mail oraz opis sprawy.'); return; }
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(dane.email)) { blad('Proszę sprawdzić adres e-mail.'); document.getElementById('kEmail').focus(); return; }
+      btn.disabled = true; btn.textContent = 'Wysyłanie…';
+      try {
+        const r = await fetch('/api/formularz', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(dane) });
+        const j = await r.json().catch(()=>({}));
+        if(r.ok && j.ok) {
+          ok.classList.add('visible'); btn.textContent = 'Wysłano ✓';
+          return;
+        }
+        blad(r.status===429
+          ? 'Wysłano zbyt wiele wiadomości w&nbsp;krótkim czasie. Spróbuj za kilka minut albo napisz bezpośrednio na&nbsp;' + MAIL + '.'
+          : 'Nie udało się wysłać wiadomości. Napisz bezpośrednio na&nbsp;' + MAIL + ' lub zadzwoń: <a href="tel:+48222993118">22&nbsp;299&nbsp;31&nbsp;18</a>.');
+      } catch(_) {
+        blad('Nie udało się wysłać wiadomości (brak połączenia). Napisz bezpośrednio na&nbsp;' + MAIL + ' lub zadzwoń: <a href="tel:+48222993118">22&nbsp;299&nbsp;31&nbsp;18</a>.');
+      }
+      btn.disabled = false; btn.textContent = 'Wyślij zapytanie →';
+    });
+  })();
 </script>
 
 <script src="mobile-nav.js"></script>
