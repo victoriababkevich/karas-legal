@@ -1,7 +1,13 @@
 // Wysyłka formularzy strony (Kontakt i kalkulator słupów) przez Microsoft 365 (Microsoft Graph).
 //
 // Zmienne środowiskowe (ustawiane WYŁĄCZNIE w panelu Vercel, nigdy w kodzie):
-//   M365_TENANT_ID, M365_CLIENT_ID, M365_CLIENT_SECRET  – dane aplikacji z Microsoft Entra ID
+//   M365_TENANT_ID, M365_CLIENT_ID  – dane aplikacji z Microsoft Entra ID
+//   Logowanie do Microsoft BEZ hasła (zalecane): federacja OIDC Vercel → Entra (federated credential).
+//     Funkcja przekazuje Microsoftowi krótkotrwały token Vercela (nagłówek x-vercel-oidc-token).
+//     W Entra: Issuer https://oidc.vercel.com/<team-slug>,
+//              Subject owner:<team-slug>:project:<nazwa-projektu>:environment:production,
+//              Audience https://vercel.com/<team-slug>
+//   M365_CLIENT_SECRET – tylko awaryjnie, gdyby federacji nie dało się użyć (wtedy ma pierwszeństwo).
 //   FORM_SENDER     – skrzynka nadawcza, np. formularz@karas-chacia.com
 //   FORM_RECIPIENT  – adres, na który trafiają zgłoszenia (kancelaria@karas-chacia.com)
 //
@@ -43,14 +49,17 @@ function przekroczonyLimit(ip) {
   return false;
 }
 
-async function pobierzToken() {
+async function pobierzToken(oidc) {
   if (token && Date.now() < tokenWaznyDo - 60000) return token;
+  const uwierzytelnienie = process.env.M365_CLIENT_SECRET
+    ? { client_secret: process.env.M365_CLIENT_SECRET }
+    : { client_assertion_type: 'urn:ietf:params:oauth:client-assertion-type:jwt-bearer', client_assertion: oidc || '' };
   const r = await fetch(`https://login.microsoftonline.com/${encodeURIComponent(process.env.M365_TENANT_ID)}/oauth2/v2.0/token`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({
       client_id: process.env.M365_CLIENT_ID,
-      client_secret: process.env.M365_CLIENT_SECRET,
+      ...uwierzytelnienie,
       scope: 'https://graph.microsoft.com/.default',
       grant_type: 'client_credentials',
     }),
@@ -61,8 +70,8 @@ async function pobierzToken() {
   return token;
 }
 
-async function wyslij({ temat, trescHtml, do: odbiorca, odpowiedzDo }) {
-  const t = await pobierzToken();
+async function wyslij({ temat, trescHtml, do: odbiorca, odpowiedzDo, oidc }) {
+  const t = await pobierzToken(oidc);
   const message = {
     subject: temat,
     body: { contentType: 'HTML', content: trescHtml },
@@ -96,8 +105,9 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') { res.setHeader('Allow', 'POST'); return res.status(405).json({ ok: false }); }
   if (!dozwolonyOrigin(req.headers.origin)) return res.status(403).json({ ok: false });
 
-  const wymagane = ['M365_TENANT_ID', 'M365_CLIENT_ID', 'M365_CLIENT_SECRET', 'FORM_SENDER', 'FORM_RECIPIENT'];
-  if (wymagane.some(k => !process.env[k])) {
+  const wymagane = ['M365_TENANT_ID', 'M365_CLIENT_ID', 'FORM_SENDER', 'FORM_RECIPIENT'];
+  const oidc = req.headers['x-vercel-oidc-token'];
+  if (wymagane.some(k => !process.env[k]) || (!process.env.M365_CLIENT_SECRET && !oidc)) {
     console.error('formularz: brak konfiguracji');
     return res.status(503).json({ ok: false });
   }
@@ -137,14 +147,14 @@ module.exports = async (req, res) => {
     (emailOk ? '' : ' – <b>ta osoba nie podała e-maila, kontakt telefoniczny</b>') + '.</p>';
 
   try {
-    await wyslij({ temat, trescHtml: tresc, do: process.env.FORM_RECIPIENT, odpowiedzDo: emailOk ? d.email : null });
+    await wyslij({ temat, trescHtml: tresc, do: process.env.FORM_RECIPIENT, odpowiedzDo: emailOk ? d.email : null, oidc });
   } catch (e) {
     console.error('formularz: wysyłka nieudana', e.message);   // tylko kod błędu, bez danych z formularza
     return res.status(502).json({ ok: false });
   }
   if (emailOk) {
     try {
-      await wyslij({ temat: 'Otrzymaliśmy Twoje zgłoszenie – Karaś Chacia i Wspólnicy', trescHtml: POTWIERDZENIE, do: d.email, odpowiedzDo: process.env.FORM_RECIPIENT });
+      await wyslij({ temat: 'Otrzymaliśmy Twoje zgłoszenie – Karaś Chacia i Wspólnicy', trescHtml: POTWIERDZENIE, do: d.email, odpowiedzDo: process.env.FORM_RECIPIENT, oidc });
     } catch (e) {
       console.error('formularz: potwierdzenie nieudane', e.message);  // zgłoszenie już doszło – nie zgłaszamy błędu osobie
     }
