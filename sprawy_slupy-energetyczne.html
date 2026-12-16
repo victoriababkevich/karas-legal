@@ -657,6 +657,10 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
 .sp-check{display:flex;align-items:flex-start;gap:10px;color:rgba(255,255,255,.92);font-size:14.5px;font-weight:500;line-height:1.5;}
 .sp-check::before{content:"✓";color:var(--T);font-weight:900;flex-shrink:0;font-size:16px;}
 .cr-contact-success{text-align:center;padding:28px 16px;}
+.cf-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden;}
+.cf-error{display:none;background:#fdecec;border:1.5px solid rgba(200,40,40,.3);border-radius:10px;padding:12px 14px;font-size:13px;color:#7a1414;font-weight:600;margin-top:12px;line-height:1.5;}
+.cf-error.visible{display:block;}
+.cf-error a{color:inherit;text-decoration:underline;}
 .cr-contact-success .success-icon{font-size:40px;margin-bottom:12px;}
 .cr-contact-success h3{color:var(--N);margin-bottom:8px;}
 .cr-contact-success p{color:var(--mut);font-size:14px;line-height:1.6;}
@@ -988,8 +992,10 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
             <input placeholder="Telefon" type="tel" id="cf-phone">
             <input placeholder="E-mail" type="email" id="cf-email">
             <input placeholder="Numer działki (np. 123/4)" type="text" id="cf-dzialka">
+            <div class="cf-hp" aria-hidden="true"><label for="cf-www">Nie wypełniaj tego pola</label><input type="text" id="cf-www" tabindex="-1" autocomplete="off"></div>
           </div>
           <button class="calc-btn gold" type="button" id="contactSubmit">Chcę bezpłatną analizę sprawy</button>
+          <div class="cf-error" id="cfError" role="alert"></div>
           <div class="cr-privacy">Administratorem danych podanych w&nbsp;formularzu jest Karaś Chacia i&nbsp;Wspólnicy sp.&nbsp;k. Dane będą przetwarzane w&nbsp;celu przeprowadzenia wstępnej analizy zgłoszenia dotyczącego nieruchomości, udzielenia odpowiedzi oraz ewentualnego podjęcia działań zmierzających do&nbsp;zawarcia umowy o&nbsp;świadczenie usług prawnych. Szczegółowe informacje o&nbsp;przetwarzaniu danych i&nbsp;przysługujących prawach znajdują się w <a href="polityka-prywatnosci.html" target="_blank" rel="noopener">Polityce prywatności</a>.</div>
         </div>
       </div>
@@ -1199,18 +1205,24 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
     setTimeout(() => { panel.style.boxShadow = ''; }, 1800);
   });
 
-  // Formularz kontaktowy
-  $('contactSubmit').addEventListener('click', () => {
+  // Formularz kontaktowy – wysyłka przez /api/formularz (Microsoft 365)
+  const cfStart = Date.now();
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  $('contactSubmit').addEventListener('click', async () => {
     const name    = $('cf-name').value.trim();
     const phone   = $('cf-phone').value.trim();
     const email   = $('cf-email').value.trim();
     const contact = phone || email;
+    const err = $('cfError');
+    const MAIL = '<a href="mailto:kancelaria@karas-chacia.com">kancelaria@karas-chacia.com</a>';
+    err.classList.remove('visible');
 
     // reset błędów
     ['cf-name','cf-phone','cf-email'].forEach(id => $(id).classList.remove('field-error'));
 
     if (!name)    { $('cf-name').classList.add('field-error');  $('cf-name').focus();  return; }
     if (!contact) { $('cf-phone').classList.add('field-error'); $('cf-email').classList.add('field-error'); $('cf-phone').focus(); return; }
+    if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { $('cf-email').classList.add('field-error'); $('cf-email').focus(); return; }
 
     const wynik  = $('totalRange').textContent;
     const area   = $('area').value || '—';
@@ -1218,21 +1230,33 @@ input[type=range] { padding:0; height:34px; accent-color:var(--T); border:0; wid
     const K      = $('kCoef').value || '—';
     const device = document.querySelector('.cdevice.active small')?.textContent || '';
     const dzialka= $('cf-dzialka').value.trim();
+    const opisWyniku = `${wynik} (${device}; ${area} m² × ${C} zł × K ${K})`;
 
-    document.querySelector('.cr-contact').innerHTML = `
-      <div class="cr-contact-success">
+    const btn = $('contactSubmit');
+    btn.disabled = true; const btnTxt = btn.textContent; btn.textContent = 'Wysyłanie…';
+    try {
+      const r = await fetch('/api/formularz', { method:'POST', headers:{'Content-Type':'application/json'},
+        body: JSON.stringify({ typ:'slupy', imie:name, telefon:phone, email, dzialka, wynik:opisWyniku, www:$('cf-www').value, t:Date.now()-cfStart }) });
+      const j = await r.json().catch(()=>({}));
+      if (r.ok && j.ok) {
+        document.querySelector('.cr-contact').innerHTML = `
+      <div class="cr-contact-success" role="status">
         <div class="success-icon">✓</div>
         <h3>Zgłoszenie wysłane</h3>
-        <p>Oddzwonimy do Ciebie w ciągu jednego dnia roboczego.<br>
-        Twój szacunek: <strong style="color:var(--T)">${wynik}</strong><br>
-        (${device}; ${area} m² × ${C} zł × K ${K}${dzialka ? '; działka: ' + dzialka : ''})</p>
+        <p>Odezwiemy się w ciągu jednego dnia roboczego.<br>
+        Twój szacunek: <strong style="color:var(--T)">${esc(wynik)}</strong><br>
+        (${esc(device)}; ${esc(area)} m² × ${esc(C)} zł × K ${esc(K)}${dzialka ? '; działka: ' + esc(dzialka) : ''})</p>
       </div>`;
-
-    // przygotuj mailto jako fallback do czasu integracji CRM
-    const body = encodeURIComponent(
-      `Imię: ${name}\nTelefon: ${phone}\nE-mail: ${email}\nDziałka: ${dzialka}\n\nUrządzenie: ${device}\nPowierzchnia: ${area} m²\nCena m²: ${C} zł\nK: ${K}\nSzacunek: ${wynik}`
-    );
-    fetch('', {method:'POST', body: new URLSearchParams({name, phone, email, dzialka, device, area, C, K, wynik})}).catch(()=>{});
+        return;
+      }
+      err.innerHTML = r.status === 429
+        ? 'Wysłano zbyt wiele zgłoszeń w&nbsp;krótkim czasie. Spróbuj za kilka minut albo napisz na&nbsp;' + MAIL + '.'
+        : 'Nie udało się wysłać zgłoszenia. Napisz na&nbsp;' + MAIL + ' lub zadzwoń: <a href="tel:+48222993118">22&nbsp;299&nbsp;31&nbsp;18</a>.';
+    } catch (_) {
+      err.innerHTML = 'Nie udało się wysłać zgłoszenia (brak połączenia). Napisz na&nbsp;' + MAIL + ' lub zadzwoń: <a href="tel:+48222993118">22&nbsp;299&nbsp;31&nbsp;18</a>.';
+    }
+    err.classList.add('visible');
+    btn.disabled = false; btn.textContent = btnTxt;
   });
 
   calc();
