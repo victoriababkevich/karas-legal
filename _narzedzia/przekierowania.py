@@ -35,10 +35,13 @@ def cel(dest):
     return dest if dest.startswith("http") else NOWA + dest
 
 redirects = [
+    # „/:path*” w Vercelu nie łapie gołego „/” — strona główna potrzebuje osobnej reguły
+    {"source": "/", "has": has(r"^karas-legal\.vercel\.app$"), "destination": NOWA + "/", "permanent": True},
     {"source": "/:path*", "has": has(r"^karas-legal\.vercel\.app$"), "destination": NOWA + "/:path*", "permanent": True},
     {"source": "/:path*", "has": has(r"^karas-chacia\.com$"), "destination": NOWA + "/:path*", "permanent": True},
 ]
 ogolne = {}
+strona_glowna = None
 with open("_do-migracji/przekierowania-stara-strona.csv", encoding="utf-8") as f:
     for row in csv.DictReader(f, delimiter=";"):
         stary, nowy = row["stary_adres"].strip(), row["nowy_adres"].strip()
@@ -48,10 +51,12 @@ with open("_do-migracji/przekierowania-stara-strona.csv", encoding="utf-8") as f
             ogolne[stary] = nowy
             continue
         if stary == "/":
-            continue  # obsłuży reguła ogólna /*
+            strona_glowna = nowy
+            continue
         redirects.append({"source": zrodlo(stary), "has": has(STARA_HOST), "destination": cel(nowy), "permanent": True})
 if "/blog/post/*" in ogolne:
     redirects.append({"source": "/blog/post/:id*", "has": has(STARA_HOST), "destination": cel(ogolne["/blog/post/*"]), "permanent": True})
+redirects.append({"source": "/", "has": has(STARA_HOST), "destination": cel(strona_glowna or ogolne.get("/*", "/")), "permanent": True})
 redirects.append({"source": "/:path*", "has": has(STARA_HOST), "destination": cel(ogolne.get("/*", "/")), "permanent": True})
 
 # stałe przekierowania nowej strony (bez warunku hosta) — z dotychczasowego vercel.json
@@ -59,6 +64,7 @@ stare = json.load(open("vercel.json", encoding="utf-8"))
 redirects += [r for r in stare.get("redirects", []) if "has" not in r]
 
 config = {
+    "regions": stare.get("regions", ["fra1"]),  # funkcja formularzy we Frankfurcie
     "headers": [
         {"source": "/(.*)", "headers": [
             {"key": "X-Content-Type-Options", "value": "nosniff"},

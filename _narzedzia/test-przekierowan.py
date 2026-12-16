@@ -59,6 +59,7 @@ for s, cel in testy:
 sprawdz("https://www.karas-legal.com/kontakt", NOWA + "/kontakt.html")
 sprawdz("https://karas-chacia.com/kontakt.html", NOWA + "/kontakt.html")
 sprawdz("https://karas-legal.vercel.app/kontakt.html", NOWA + "/kontakt.html")
+sprawdz("https://karas-legal.vercel.app/", NOWA + "/")
 # cele odpowiadają 200
 for cel in sorted({c.split("#")[0] for _, c in testy if c.startswith(NOWA)}):
     st, _ = zapytaj(cel)

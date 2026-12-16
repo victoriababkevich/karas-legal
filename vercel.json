@@ -40,6 +40,17 @@
   ],
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "^karas-legal\\.vercel\\.app$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -697,6 +708,17 @@
         }
       ],
       "destination": "https://www.karas-chacia.com/publikacje.html",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "^(www\\.)?karas-legal\\.com$"
+        }
+      ],
+      "destination": "https://www.karas-chacia.com/",
       "permanent": true
     },
     {
