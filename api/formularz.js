@@ -64,7 +64,11 @@ async function pobierzToken(oidc) {
       grant_type: 'client_credentials',
     }),
   });
-  if (!r.ok) throw new Error(`token ${r.status}`);
+  if (!r.ok) {
+    const j = await r.json().catch(() => ({}));
+    // tylko kod błędu Microsoft (AADSTS…), bez danych z formularza
+    throw new Error(`token ${r.status} ${j.error || ''} ${(j.error_description || '').split(/\r?\n/)[0].slice(0, 300)}`);
+  }
   const j = await r.json();
   token = j.access_token; tokenWaznyDo = Date.now() + (j.expires_in || 3600) * 1000;
   return token;
@@ -83,7 +87,10 @@ async function wyslij({ temat, trescHtml, do: odbiorca, odpowiedzDo, oidc }) {
     headers: { Authorization: `Bearer ${t}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ message, saveToSentItems: false }),
   });
-  if (r.status !== 202) throw new Error(`sendMail ${r.status}`);
+  if (r.status !== 202) {
+    const j = await r.json().catch(() => ({}));
+    throw new Error(`sendMail ${r.status} ${j.error?.code || ''} ${(j.error?.message || '').slice(0, 300)}`);
+  }
 }
 
 function wiersze(pary) {
